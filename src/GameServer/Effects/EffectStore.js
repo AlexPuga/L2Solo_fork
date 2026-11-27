@@ -1,6 +1,6 @@
 const FailureLog = require('../../FailureLog');
 const DEFAULT_EFFECT_LEVEL = 1;
-const BUFF_LIMIT = 30;
+const BUFF_LIMIT = 20;
 const DEBUFF_RESERVED_SLOTS = 10;
 const SELF_PACKET_LIMIT = 30;
 const PARTY_PACKET_LIMIT = 20;
@@ -191,6 +191,8 @@ function orderedEffects(actor) {
     return [...commonBuffs, ...specialBuffs, ...debuffs];
 }
 
+// An actor's buff slots: C4's BUFF_LIMIT, or for a real player the Solo Helper's
+// [SoloHelper] buffSlots (fork-only, mine/solo-buffer: 20-28).
 function limitFor(actor) {
     const session = actor?.session;
     if (!session || actor.fetchKind || String(session.accountId || '').startsWith('bot_')) return BUFF_LIMIT;
