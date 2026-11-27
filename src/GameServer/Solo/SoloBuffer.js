@@ -31,7 +31,7 @@ const BOARD_COLUMNS = 3;
 // so one board page fits the client's packet and row limits.
 const GROUPS = Object.freeze([
     { id: 'prophet', label: 'Prophet', ids: [1204, 1086, 1068, 1040, 1077, 1242, 1240, 1062, 1268, 1045, 1048,
-        1035, 1036, 1059, 1085, 1078, 1303, 1087, 1243] },
+            1035, 1036, 1059, 1085, 1078, 1303, 1087, 1243] },
     { id: 'resist', label: 'Resists', ids: [1259, 1304, 1073, 1044, 1032, 1033, 1182, 1189, 1191, 1257] },
     // Each class line with its 3rd class: Doomcryer's Chant of Spirit (1362), Dominator buffs (1364, 1365).
     { id: 'chants', label: 'Chants', ids: [1007, 1009, 1006, 1002, 1251, 1252, 1253, 1284, 1308, 1309, 1310, 1362] },
@@ -246,9 +246,25 @@ function restore(session, actor) {
 
 // Runs one action and returns what the page shows next: { group, message }.
 // group is set when the action belongs to a group page; message is one status line.
+// The Last Hero event (branch feat/last-hero), when installed, locks the buffer for its
+// fighters: they fight with the event's buffs only.
+let heroEvent;
+function lastHero() {
+    if (heroEvent !== undefined) return heroEvent;
+    try { heroEvent = invoke('GameServer/Events/LastHero/LastHero'); } catch (error) {
+        if (error?.code !== 'MODULE_NOT_FOUND') utils.infoWarn('SoloBuffer', 'Last Hero lock off: %s', error.message);
+        heroEvent = null;
+    }
+    return heroEvent;
+}
+const LOCKED_ACTIONS = new Set(['one', 'preset', 'mine', 'pet', 'restore']);
+
 function act(session, action = '', arg = '') {
     const actor = session.actor;
     const deadReason = () => (actor.isDead?.() ? 'You cannot be buffed while dead.' : '');
+    if (LOCKED_ACTIONS.has(String(action || '')) && lastHero()?.buffsLocked?.(actor)) {
+        return { message: 'Not during Last Hero: you fight with the event buffs.' };
+    }
     switch (String(action || '')) {
         case 'group':
             return { group: groupById(arg) ? arg : undefined };
@@ -316,16 +332,13 @@ function boardStatus(actor, message) {
     const limit = slotsOf(actor);
     const count = Html.font(`${used}/${limit}`, used >= limit ? Html.COLOR.warn : Html.COLOR.ok);
     const note = used >= limit ? 'full - a new buff replaces your oldest' : `${config().buffMinutes} min each`;
-    return `<table width=${BOARD_WIDTH} bgcolor=222222><tr>`
-        + `<td width=6></td><td width=250 height=24>Buffs ${count} ${Html.font(note)}</td>`
+    return `<table width=${BOARD_WIDTH}><tr>`
+        + `<td width=6></td><td width=250 height=24>Buffs ${count} ${Html.font(note, Style.SOFT)}</td>`
         + `<td width=348 align=right>${message ? Html.font(message, Html.COLOR.link) : ''}</td><td width=6></td>`
         + '</tr></table>';
 }
 
-function heading(label) {
-    return `<br1><table width=${BOARD_WIDTH}><tr><td>${Html.font(label, Html.COLOR.title)}</td></tr></table>`
-        + `<img src="L2UI.SquareGray" width=${BOARD_WIDTH} height=1><br1>`;
-}
+const heading = (label) => Style.heading(label);
 
 function presetTiles() {
     const tiles = [
@@ -354,7 +367,7 @@ function buffGrid(group, active) {
         const cells = group.buffs.slice(i, i + BOARD_COLUMNS).map((buff) => {
             const effect = active.get(buff.selfId);
             const name = effect ? Html.font(buff.name, Html.COLOR.ok) : Html.esc(buff.name);
-            const detail = Html.font(`Lv ${buff.level}`) + (effect ? ` ${Html.font(minutesLeft(effect), Html.COLOR.ok)}` : '');
+            const detail = Html.font(`Lv ${buff.level}`, Style.SOFT) + (effect ? ` ${Html.font(minutesLeft(effect), Html.COLOR.ok)}` : '');
             return `<td width=38 height=38>${iconButton(buff.selfId, `one ${buff.selfId}`)}</td>`
                 + `<td width=${cellWidth - 38}><a action="bypass ${B(`one ${buff.selfId}`)}">${name}</a><br1>${detail}</td>`;
         });

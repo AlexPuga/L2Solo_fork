@@ -130,8 +130,8 @@ function dispatchLocalCommand(session, data) {
         return true;
     }
 
-    if (invoke('GameServer/Solo/SoloHelper').command(session, data.text)) return true;
-
+    if (invoke('GameServer/Solo/SoloBuffer').command(session, data.text)) return true;
+    
     const ArenaDuelService = invoke('GameServer/World/ArenaDuelService');
     if (String(data.text || '').trim().toLowerCase() === '.go') {
         ArenaDuelService.handleGo(session, data.text);
