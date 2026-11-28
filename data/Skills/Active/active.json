@@ -44657,6 +44657,46 @@
         ]
     },
     {
+        "selfId": 4703,
+        "template": {
+            "name": "Gift of Seraphim",
+            "passive": false,
+            "spell": true,
+            "distance": 400
+        },
+        "time": {
+            "hitTime": 4000,
+            "reuse": 6000,
+            "buff": 120000
+        },
+        "levels": [
+            {
+                "level": 1,
+                "power": 1,
+                "mp": 0,
+                "hp": 0,
+                "itemId": 0,
+                "itemCount": 0
+            },
+            {
+                "level": 2,
+                "power": 2,
+                "mp": 0,
+                "hp": 0,
+                "itemId": 0,
+                "itemCount": 0
+            },
+            {
+                "level": 3,
+                "power": 3,
+                "mp": 0,
+                "hp": 0,
+                "itemId": 0,
+                "itemCount": 0
+            }
+        ]
+    },
+    {
         "selfId": 1304,
         "template": {
             "name": "Advanced Block",

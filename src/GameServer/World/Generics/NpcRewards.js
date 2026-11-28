@@ -41,6 +41,15 @@ function spawnGroundDrop(world, session, npc, selfId, amount) {
         partyLootLeaderId: PartyCompanionService.groundLootOwnerId(session),
         ...(typeof lootOwner === 'string' ? { partyLootGroupKey: lootOwner } : {})
     }, (item) => {
+        if (!isBotSession(session) && session?.actor) {
+            try {
+                if (world.pickupItem(session, session.actor, item) === true) {
+                    return;
+                }
+            } catch (error) {
+                utils.infoWarn('GameServer', 'Auto loot: %s', error.message);
+            }
+        }
         PartyCompanionService.queueRandomGroundPickup(session, item);
     });
 }

@@ -29,20 +29,60 @@ function eligibility(actor, targetClassId, { firstProfessionOnly = false } = {})
     if (!actor || actor.isDead?.()) return { ok: false, reason: 'unavailable' };
     const currentClassId = Number(actor.fetchClassId());
     const target = Number(targetClassId);
-    const { firstProfMap, secondProfMap } = ClassProgression;
 
-    if (firstProfMap[currentClassId]?.includes(target)) {
+    // === RACIAL RESTRICTIONS DISABLED ===
+    // Now we only check the level and the class ID range.
+    // This allows any race to become any class.
+
+    const baseClassIDs = [0, 10, 18, 25, 31, 38, 44, 49, 53];
+    const prof1ClassIDs = [1, 4, 7, 11, 15, 19, 22, 26, 29, 31, 38, 39, 42, 45, 47, 50, 54, 56];
+    const prof2ClassIDs = [2, 3, 5, 6, 8, 9, 12, 13, 14, 16, 17, 19, 22, 26, 29, 20, 21, 23, 24, 27, 28, 30, 32, 33, 34, 35, 36, 37, 39, 42, 40, 41, 43, 45, 46, 47, 48, 50, 51, 52, 54, 55, 56, 57];
+
+    // 1. Base class
+    if (baseClassIDs.includes(target)) {
+        return { ok: true, requiredLevel: 0, currentClassId, targetClassId: target };
+    }
+
+    // 2. Check for 1st profession (Level 20+)
+    // 1st profession IDs: 1-18
+    if (prof1ClassIDs.includes(target)) {
         return { ok: true, requiredLevel: 20, currentClassId, targetClassId: target };
     }
-    if (firstProfessionOnly) return { ok: false, reason: 'wrong_profession' };
-    if (secondProfMap[currentClassId]?.includes(target)) {
+
+    // 3. Check for 2nd profession (Level 40+)
+    // 2nd profession IDs: 19-57
+    if (prof2ClassIDs.includes(target)) {
         return { ok: true, requiredLevel: 40, currentClassId, targetClassId: target };
     }
-    if (ClassProgression.getThirdClass(target)?.parentClassId === currentClassId) {
+
+    // 4. Check for 3rd profession (Level 76+)
+    // 3rd profession IDs: 88-118
+    if (target >= 88 && target <= 118) {
         return { ok: true, requiredLevel: 76, currentClassId, targetClassId: target };
     }
+
+    // If the ID does not fall within these ranges, return an error
     return { ok: false, reason: 'wrong_profession' };
 }
+
+// function eligibility(actor, targetClassId, { firstProfessionOnly = false } = {}) {
+//     if (!actor || actor.isDead?.()) return { ok: false, reason: 'unavailable' };
+//     const currentClassId = Number(actor.fetchClassId());
+//     const target = Number(targetClassId);
+//     const { firstProfMap, secondProfMap } = ClassProgression;
+//
+//     if (firstProfMap[currentClassId]?.includes(target)) {
+//         return { ok: true, requiredLevel: 20, currentClassId, targetClassId: target };
+//     }
+//     if (firstProfessionOnly) return { ok: false, reason: 'wrong_profession' };
+//     if (secondProfMap[currentClassId]?.includes(target)) {
+//         return { ok: true, requiredLevel: 40, currentClassId, targetClassId: target };
+//     }
+//     if (ClassProgression.getThirdClass(target)?.parentClassId === currentClassId) {
+//         return { ok: true, requiredLevel: 76, currentClassId, targetClassId: target };
+//     }
+//     return { ok: false, reason: 'wrong_profession' };
+// }
 
 // The transferable unit is shared by the legacy Sylvain bypass and quest
 // endings. It persists first, then refreshes skills, stats and every client

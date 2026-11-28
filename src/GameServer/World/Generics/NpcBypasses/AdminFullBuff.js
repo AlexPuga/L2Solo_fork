@@ -8,7 +8,7 @@ const ClassProgression = invoke('GameServer/ClassProgression');
 const SummonControl = invoke('GameServer/Npc/SummonControl');
 const activeSkills = C4SkillRules.expandSourcedLevels(require('../../../../../data/Skills/Active/active.json'));
 
-const ADMIN_BUFF_DURATION_MS = 20 * 60 * 1000;
+const ADMIN_BUFF_DURATION_MS = 120 * 60 * 1000;
 
 const COMMON_BUFFS = [
     [1035, 4], // Mental Shield
@@ -34,7 +34,8 @@ const MAGE_BUFFS = [
     [1062, 2], // Berserker Spirit
     [1078, 6], // Concentration
     [1085, 3], // Acumen
-    [1303, 2]  // Wild Magic
+    [1303, 2],  // Wild Magic
+    [4703, 3]  // Gift of Seraphim
 ];
 
 const PROFILES = {
@@ -43,6 +44,7 @@ const PROFILES = {
         ...PHYSICAL_BUFFS,
         [1356, 1], // Prophecy of Fire
         [264, 1],  // Song of Earth
+        [268, 1],  // Song of Wind
         [269, 1],  // Song of Hunter
         [271, 1],  // Dance of Warrior
         [274, 1],  // Dance of Fire
@@ -54,6 +56,7 @@ const PROFILES = {
         ...PHYSICAL_BUFFS,
         [1357, 1], // Prophecy of Wind
         [266, 1],  // Song of Water
+        [268, 1],  // Song of Wind
         [269, 1],  // Song of Hunter
         [271, 1],  // Dance of Warrior
         [272, 1],  // Dance of Inspiration
@@ -83,6 +86,7 @@ const PROFILES = {
         [1356, 1], // Prophecy of Fire
         [264, 1],  // Song of Earth
         [267, 1],  // Song of Warding
+        [268, 1],  // Song of Wind
         [304, 1],  // Song of Vitality
         [305, 1],  // Song of Vengeance
         [271, 1],  // Dance of Warrior
@@ -95,6 +99,7 @@ const PROFILES = {
         [1355, 1], // Prophecy of Water
         [264, 1],  // Song of Earth
         [267, 1],  // Song of Warding
+        [268, 1],  // Song of Wind
         [304, 1],  // Song of Vitality
         [349, 1],  // Song of Renewal
         [363, 1],  // Song of Meditation
@@ -111,6 +116,7 @@ const PROFILES = {
         [1355, 1], // Prophecy of Water
         [264, 1],  // Song of Earth
         [267, 1],  // Song of Warding
+        [268, 1],  // Song of Wind
         [304, 1],  // Song of Vitality
         [349, 1],  // Song of Renewal
         [363, 1],  // Song of Meditation
@@ -129,6 +135,7 @@ const PROFILES = {
         [1085, 3], // Acumen
         [264, 1],  // Song of Earth
         [267, 1],  // Song of Warding
+        [268, 1],  // Song of Wind
         [269, 1],  // Song of Hunter
         [271, 1],  // Dance of Warrior
         [274, 1],  // Dance of Fire

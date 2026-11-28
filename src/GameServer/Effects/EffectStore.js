@@ -1,6 +1,6 @@
 const FailureLog = require('../../FailureLog');
 const DEFAULT_EFFECT_LEVEL = 1;
-const BUFF_LIMIT = 20;
+const BUFF_LIMIT = 30;
 const DEBUFF_RESERVED_SLOTS = 10;
 const SELF_PACKET_LIMIT = 30;
 const PARTY_PACKET_LIMIT = 20;
@@ -191,10 +191,16 @@ function orderedEffects(actor) {
     return [...commonBuffs, ...specialBuffs, ...debuffs];
 }
 
+function limitFor(actor) {
+    const session = actor?.session;
+    if (!session || actor.fetchKind || String(session.accountId || '').startsWith('bot_')) return BUFF_LIMIT;
+    return require('../Solo/SoloConfig').config().buffSlots;
+}
+
 function enforceSlotLimits(actor) {
     const effects = orderedEffects(actor);
     const debuffCount = effects.filter((effect) => effect.type === 'debuff').length;
-    const allowedBuffs = Math.max(0, BUFF_LIMIT - Math.max(0, debuffCount - DEBUFF_RESERVED_SLOTS));
+    const allowedBuffs = Math.max(0, limitFor(actor) - Math.max(0, debuffCount - DEBUFF_RESERVED_SLOTS));
     const countedBuffs = effects.filter(includedInBuffCount);
     const excess = Math.max(0, countedBuffs.length - allowedBuffs);
     return countedBuffs.slice(0, excess).filter((effect) => removeStored(actor, effect.key));
@@ -324,6 +330,7 @@ function abnormalMask(actor) {
 
 module.exports = {
     BUFF_LIMIT,
+    limitFor,
     includedInBuffCount,
     DEBUFF_RESERVED_SLOTS,
     SELF_PACKET_LIMIT,

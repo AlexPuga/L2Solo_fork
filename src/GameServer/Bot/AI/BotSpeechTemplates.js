@@ -5,936 +5,936 @@
 // Dialogue entries with { when, yes, no } choose a line using a caller flag.
 const catalog = {
     "town.equipment-market-selected": [
-        "Might be worth checking {seller} for {item}.",
-        "{seller}'s price for {item} looks better. I'll take a look.",
-        "Going to have a look at {seller}'s {item}."
+        "Может быть, стоит проверить {seller} на предмет {item}.",
+        "{seller}'s цена на {item} выглядит лучше. Я посмотрю.",
+        "Пойду посмотрю {item} у {seller}."
     ],
     "town.warehouse-not-in-town": [
-        "Can't find a warehouse here. I'll hang on to the good stuff.",
-        "No luck with storage. The valuables are staying with me."
+        "Здесь не нашлось склада. Оставлю хорошие вещи с собой.",
+        "Нет повезло со складом. Тащим хабар дальше."
     ],
     "town.warehouse-selected": [
-        "Dropping a few things off with {merchant} before I shop.",
-        "I'll leave the good stuff with {merchant}, then clear out my bag."
+        "Скину несколько вещей {merchant} перед тем, как пойду закупаться.",
+        "Я к {merchant}, нужног очистить инвентарь."
     ],
     "town.shopping-cancelled": [
-        "Shopping can wait. Staying with the party.",
-        "I'll leave the shopping for later and stick with you.",
-        "Never mind the shops \u2014 staying with the group.",
-        "I'll handle the errands next time we're in town."
+        "Закуплючь позже. Останусь с группой.",
+        "Оставлю покупки на потом и останусь с вами.",
+        "Нет, не буду ходить по магазинам — останусь с группой.",
+        "Я займусь делами в следующий раз, когда будем в городе."
     ],
     "town.buyer-selected": [
-        "Taking this loot to {merchant} in {town}.",
-        "{merchant} is buying, so I'll sell there.",
-        "Found a player buyer in {town}: {merchant}."
+        "Привезу эту добычу к {merchant} в {town}.",
+        "{merchant} скупает, поэтому я продам там.",
+        "Нашел игрока-скупщика в {town}: {merchant}."
     ],
     "town.buyer-selected.player": [
-        "Taking this loot to {merchant} in {town}.",
-        "{merchant} is buying, so I'll sell there.",
-        "Found a buyer in {town}: {merchant}.",
-        "I'll see what {merchant} offers for this haul."
+        "Привезу эту добычу к {merchant} в {town}.",
+        "{merchant} покупает, поэтому я продам там.",
+        "Нашел покупателя в {town}: {merchant}.",
+        "Посмотрю, что предлагает {merchant} за этот груз."
     ],
     "town.npc-seller-unavailable": [
-        "Can't find anyone to sell this lot to. I'll try again later.",
-        "No luck with the shops. Guess I'm carrying this a little longer."
+        "Не нашлось никого, кто бы купил этот груз. Попробую позже.",
+        "Нет удачи с магазинами. Думаю, я буду нести это немного дольше."
     ],
     "town.npc-seller-selected": [
-        "I'll see what {merchant} in {town} will give me for this lot.",
-        "No luck finding a buyer. Off to {merchant}'s shop in {town}."
+        "Посмотрю, сколько {merchant} в {town} готов заплатить за этот груз.",
+        "Не нашлось покупателя. Пойду в магазин {merchant} в {town}."
     ],
     "town.alternate-warehouse": [
-        "Can't get to {merchant}. I'll try {alternate}.",
-        "I'll leave this with {alternate} instead, if I can get through."
+        "Нельзя добраться до {merchant}. Попробую {alternate}.",
+        "Я оставлю это у {alternate}, если смогу пройти."
     ],
     "town.warehouse-unreachable": [
-        "Can't get to the warehouse. I'll keep the valuables on me.",
-        "I'll sort out storage another time. Keeping the good stuff."
+        "Не получается добраться до склада. Я сохраню ценные вещи с собой.",
+        "Позже решу вопрос с хранением. Оставлю хорошие вещи."
     ],
     "town.alternate-equipment-shop": [
-        "Can't get to {merchant}. Trying {alternate} instead.",
-        "I'll have a look at {alternate}; no luck getting through here."
+        "Нельзя добраться до {merchant}. Попробую {alternate} вместо этого.",
+        "Я посмотрю на {alternate}; здесь не получается пройти."
     ],
     "town.alternate-town-shop": [
-        "Can't reach {merchant}. I'll try {alternate}.",
-        "That way's blocked. Let's see if I can get to {alternate}."
+        "Не могу добраться до {merchant}. Попробую {alternate}.",
+        "Этот путь заблокирован. Посмотрим, смогу ли я добраться до {alternate}."
     ],
     "town.shop-unreachable": [
-        "I couldn't reach the shop. I'll retry later.",
-        "Can't get through to the merchant. I'll retry later."
+        "Я не мог добраться до магазина. Повторюсь позже.",
+        "Не получается пройти к торговцу. Повторюсь позже."
     ],
     "town.warehouse-deposit": [
-        "Left {items} with {merchant}. A bit more room in my bag now.",
-        "{merchant} is looking after {items} for me."
+        "Оставил {items} у {merchant}. Теперь немного свободного места в рюкзаке.",
+        "{merchant} хранит {items} за меня."
     ],
     "town.warehouse-unavailable": [
-        "Couldn't leave this with {merchant}. I'll hang on to it.",
-        "No luck putting this away. I'll try again later."
+        "Не получилось оставить это у {merchant}. Я сохраню его с собой.",
+        "Нет удачи с тем, чтобы положить это. Попробую позже."
     ],
     "town.supply-purchased": [
-        "Got your {item} \u2014 {count} of them. Heading back.",
-        "Got the {item}. On my way back to you.",
-        "All right, {count} {item} in the bag. Coming back."
+        "Получил ваш {item} — {count} штук. Возвращаюсь.",
+        "Получил {item}. На пути обратно к вам.",
+        "Хорошо, {count} {item} в рюкзаке. Возвращаюсь."
     ],
     "town.supply-purchase-failed.short-adena": [
-        "I'm short on Adena for those supplies. Can you spare some?",
-        "Couldn't afford the full order. I'll need a little more Adena."
+        "Не хватает Аден для этих товаров. Можете поделиться немного?",
+        "Не смог купить полный заказ. Мне нужно немного больше Аден."
     ],
     "town.supply-purchase-failed.unavailable": [
-        "Couldn't get those supplies. I'm heading back.",
-        "No luck with the purchase. Coming back empty-handed."
+        "Не удалось получить эти товары. Возвращаюсь обратно.",
+        "Нет удачи с покупкой. Возвращаюсь пустыми руками."
     ],
     "town.market-gear-purchased": [
-        "Got myself {item}. That should help.",
-        "{seller} had {item}, so I picked it up.",
-        "Well, there goes some Adena. Got {item}, though.",
-        "Picked up {item} from {seller}. Looking forward to trying it."
+        "Получил себе {item}. Это должно помочь.",
+        "{seller} имел {item}, поэтому я его взял.",
+        "Хорошо, потратил немного Аден. Получил {item}, хотя и так.",
+        "Взял {item} у {seller}. Надеюсь попробовать его."
     ],
     "town.market-offer-gone": [
-        "Couldn't get that offer. I'll keep looking.",
-        "No luck buying that one. I'll check again later."
+        "Не удалось купить это предложение. Продолжу искать.",
+        "Нет удачи с покупкой этого. Проверю позже."
     ],
     "town.npc-gear-purchased": [
-        "Got myself {item}. That should help.",
-        "Found {item} at {seller}'s shop. Couldn't pass it up.",
-        "All right, got {item}. Let's see how it does.",
-        "Picked up {item} from {seller}. Worth the trip."
+        "Получил себе {item}. Это должно помочь.",
+        "Нашел {item} в магазине {seller}. Не мог его пропустить.",
+        "Хорошо, получил {item}. Посмотрим, как он будет работать.",
+        "Взял {item} у {seller}. Затратил на это усилия."
     ],
     "town.npc-gear-purchase-failed.short-adena": [
-        "That gear's a bit beyond my budget. For now.",
-        "Found something I like, but I can't afford it yet.",
-        "A little more Adena and I can think about that upgrade."
+        "Это оружие или броня немного за мою бюджет. Пока так.",
+        "Нашел что-то, что мне нравится, но я не могу позволить себе это сейчас.",
+        "Еще немного Аден и я подумаю об этом улучшении."
     ],
     "town.npc-gear-purchase-failed.unavailable": [
-        "Couldn't buy that one. I'll try again later.",
-        "No luck getting the gear this time."
+        "Не удалось купить это. Попробую позже.",
+        "Нет удачи с покупкой этого раза."
     ],
     "town.loot-sold": [
-        "{buyer} took {items} off my hands. Made {adena} Adena.",
-        "Got {adena} Adena for {items}. Thanks, {buyer}."
+        "{buyer} взял {items} со мной. Получил {adena} Аден.",
+        "Получил {adena} Аден за {items}. Спасибо, {buyer}."
     ],
     "town.shots-too-expensive": [
-        "Can't afford more {item} yet.",
-        "{item} would cost {cost} Adena. I've only got {adena}.",
-        "A bit short for {item}. I'll have to make do for now."
+        "Не могу позволить себе больше {item} сейчас.",
+        "{item} стоит {cost} Аден. У меня только {adena}.",
+        "Недостаточно для {item}. Придется довольствоваться пока."
     ],
     "town.shots-restocked": [
-        "Got another {count} {item}. That should last a bit.",
-        "Picked up some {item}. There goes {cost} Adena.",
-        "Got the shots. Ready for another run."
+        "Получил еще {count} {item}. Это должно хватить на некоторое время.",
+        "Взял некоторые {item}. Потратил {cost} Аден.",
+        "Получил пули. Готов к следующему рейду."
     ],
     "town.shots-already-stocked": [
-        "Still got plenty of {item}.",
-        "No need for more shots just yet."
+        "Еще есть достаточно {item}.",
+        "Нет необходимости в дополнительных пулях пока."
     ],
     "town.healing-potions-restocked": [
-        "Got {count} {item}, just in case.",
-        "Picked up some {item}. Better to have them and not need them."
+        "Получил {count} {item}, на всякий случай.",
+        "Взял некоторые {item}. Лучше иметь их, чем не нуждаться."
     ],
     "town.shopping-to-rebuff": [
-        "Done shopping. Quick stop at the Newbie Guide before I go.",
-        "Got what I need. Just getting fresh buffs."
+        "Закончил покупки. Быстрый остановка у Новичкового Руководства перед тем, как уйти.",
+        "Получил то, что мне нужно. Просто получу новые бонусы."
     ],
     "town.return-to-party": [
-        "All set. On my way back.",
-        "Done in town. Coming back to you.",
-        "That's the errands out of the way. Heading back."
+        "Готов. На пути обратно.",
+        "Закончил в городе. Возвращаюсь к вам.",
+        "Эти дела закончились. Возвращаюсь назад."
     ],
     "town.supply-return.ready": [
-        "Back with your supplies. I'll trade them over when it's safe.",
-        "Got the goods here. Let's wait for a quiet moment to trade."
+        "Вернулся с вашими товарами. Я обменяю их, когда будет безопасно.",
+        "Получил товары здесь. Дождемся спокойного момента для обмена."
     ],
     "town.supply-return.empty": [
-        "I'm back. Sorry, couldn't get the supplies.",
-        "Back, but empty-handed this time."
+        "Я вернулся. Извините, не смог получить товары.",
+        "Вернулся, но пустыми руками в этот раз."
     ],
     "town.newbie-guide-unreachable": [
-        "Can't get to the Newbie Guide. I'll retry later.",
-        "No luck reaching the guide. I'll retry later."
+        "Не получается добраться до Новичкового Руководства. Попробую позже.",
+        "Нет удачи с достижением руководства. Попробую позже."
     ],
     "town.newbie-blessing-complete.party": [
-        "Got my buffs. Heading back to you.",
-        "All buffed up. On my way back."
+        "Получил мои бонусы. Возвращаюсь к вам.",
+        "Все усилено. На пути обратно."
     ],
     "town.newbie-blessing-complete.solo": [
-        "Fresh buffs. Let's give it another go.",
-        "All right, ready to head out."
+        "Новые бонусы. Давайте попробуем снова.",
+        "Хорошо, готов выйти наружу."
     ],
     "town.shopping-deferred": [
-        "Staying with the party. I can sell the loot later.",
-        "The bag can wait; I'm not leaving the group for shopping.",
-        "Skipping the town run for now and keeping up with the party.",
-        "I'll handle the loot on our next town stop."
+        "Останусь с группой. Я продам добычу позже.",
+        "Рюкзак может ждать; я не собираюсь уходить из группы для покупок.",
+        "Пропущу городскую поездку сейчас и буду следовать за группой.",
+        "Я займусь добычей на следующем остановке в городе."
     ],
     "town.town-to-farm": [
-        "Done in town. Off to {place}.",
-        "Got what I need. Heading for {place}."
+        "Закончил в городе. В направлении {place}.",
+        "Получил то, что мне нужно. В направлении {place}."
     ],
     "town.farm-relocation": [
-        "Going to try {place} for a bit.",
-        "Let's see how things are around {place}.",
-        "Off to {place}."
+        "Попробую {place} на некоторое время.",
+        "Давайте посмотрим, как дела в {place}.",
+        "В направлении {place}."
     ],
     "town.heading-to-newbie-guide.in-town": [
-        "Might as well get fresh buffs while I'm here.",
-        "Quick stop at the Newbie Guide, then I'm off."
+        "Может быть, стоит получить новые бонусы пока здесь.",
+        "Быстрая остановка у Новичкового Руководства, потом я уйду."
     ],
     "town.heading-to-newbie-guide.expired": [
-        "Buffs wore off. Time to find the Newbie Guide.",
-        "Could use fresh buffs before the next run."
+        "Бонусы закончились. Пора найти Новичковое Руководство.",
+        "Могу использовать новые бонусы перед следующим рейдом."
     ],
     "town.town-trip-start": [
-        "Quick trip to {town}. A few things to take care of.",
-        "Heading into {town} for supplies. Back after that.",
-        "Off to {town} for a bit."
+        "Краткая поездка в {town}. Несколько дел, которые нужно решить.",
+        "В направлении {town} за снабжением. Вернусь после этого.",
+        "В направлении {town} на некоторое время."
     ],
     "combat.foundTarget": [
-        "Let's try that {target}.",
-        "That {target} looks manageable.",
-        "All right, {target}. Your turn.",
-        "Maybe just one more {target}."
+        "Попробуем этот {target}.",
+        "{target} выглядит управляемым.",
+        "Хорошо, {target}. Ваша очередь.",
+        "Может быть, еще один {target}."
     ],
     "combat.victory": [
-        "That will do.",
-        "Getting the hang of this.",
-        "One less thing trying to kill me.",
-        "Right. Next?"
+        "Это достаточно.",
+        "Я начинаю понимать это.",
+        "Один меньше того, кто пытается убить меня.",
+        "Хорошо. Следующий?"
     ],
     "combat.hurt": [
-        "Ouch! That {target} hits hard!",
-        "Could use a heal!",
-        "Getting a bit low here.",
-        "Heal me, please!"
+        "Ах! {target} наносит сильный удар!",
+        "Нужно лечение!",
+        "Становлюсь немного слабым здесь.",
+        "Лечи меня, пожалуйста!"
     ],
     "combat.revived": [
-        "Right. Trying that again.",
-        "Maybe a little more carefully this time.",
-        "That was an expensive lesson.",
-        "Still here. Mostly."
+        "Хорошо. Попробую снова.",
+        "Может быть, чуть более осторожно на этот раз.",
+        "Это была дорогостоящая урок.",
+        "Все еще здесь. Почти."
     ],
     "combat.death": [
-        "Well, that went badly."
+        "Ну, это было плохо."
     ],
     "combat.rest": [
-        "Need a breather."
+        "Нужно сделать перерыв."
     ],
     "combat.rested": [
-        "Right, one more try."
+        "Хорошо, еще один раз."
     ],
     "dialogue.rest.1": [
-        "You heading out again soon?",
+        "Вы собираетесь уходить снова скоро?",
         {
             "when": "cautious",
-            "yes": "In a bit. No point going back half ready.",
-            "no": "Trying to convince myself to get up."
+            "yes": "Чуть позже. Нет смысла возвращаться наполовину готовым.",
+            "no": "Пытаюсь убедить себя, что стоит встать."
         },
-        "Yeah, this is how a quick break turns into an evening."
+        "Да, так получается, когда короткий перерыв превращается в вечер."
     ],
     "dialogue.rest.2": [
-        "Taking a break around {place} too?",
-        "Yep. Giving my legs a chance to forgive me.",
-        "Let me know if that works."
+        "Вы тоже отдыхаете около {place}?",
+        "Да. Дам моим ногам шанс отдохнуть.",
+        "Скажите мне, если это работает."
     ],
     "dialogue.roads.1": [
-        "Why does the walk back always feel twice as long?",
-        "You can see the shops at the end of it. That makes it worse.",
-        "Fair point. I should stop looking at prices."
+        "Почему путь назад всегда кажется вдвое длиннее?",
+        "Вы можете видеть магазины в конце пути. Это еще хуже.",
+        "Хорошо сказано. Я должен перестать смотреть на цены."
     ],
     "dialogue.roads.2": [
-        "I swear I spend half my time walking.",
-        "The other half is deciding where to walk.",
-        "Do not remind me."
+        "Я клянусь, провожу половину времени, гуляя.",
+        "Другая половина — это решать, куда идти.",
+        "Не напоминайте мне об этом."
     ],
     "dialogue.gear.1": [
-        "Saving for a weapon or armor first?",
+        "Сначала экономить на оружии или броне?",
         {
             "when": "cautious",
-            "yes": "Armor. I like making it back in one piece.",
-            "no": "Weapon. I am getting impatient."
+            "yes": "Броня. Мне нравится возвращаться целым.",
+            "no": "Оружие. Я терпеть не могу ждать."
         },
         {
             "when": "cautious",
-            "yes": "Sensible. I keep talking myself out of the sensible option.",
-            "no": "Yeah, shiny weapons are hard to argue with."
+            "yes": "Разумно. Я постоянно говорю себе, что лучше выбрать разумный вариант.",
+            "no": "Да, блестящее оружие трудно отрицать."
         }
     ],
     "dialogue.gear.2": [
-        "Every upgrade makes the next one look more expensive.",
-        "Best not to look at the next one yet.",
-        "A bit late for that advice."
+        "Каждое улучшение делает следующее еще дороже.",
+        "Лучше не смотреть на следующее пока.",
+        "Поздно для этого совета."
     ],
     "dialogue.company.1": [
-        "Mind if I sit here a while?",
+        "Не против, если я посижу здесь немного?",
         {
             "when": "social",
-            "yes": "Please do. Beats staring at the road alone.",
-            "no": "Go ahead. I am not moving for a bit."
+            "yes": "Пожалуйста, делайте. Лучше смотреть на дорогу в одиночку.",
+            "no": "Идите вперед. Я не собираюсь двигаться пока."
         },
-        "Good. Neither am I."
+        "Хорошо. И я тоже."
     ],
     "dialogue.company.2": [
-        "Ever say \"one more run\" and actually mean it?",
+        "Вы когда-нибудь говорили «еще один рейд» и действительно имели в виду это?",
         {
             "when": "social",
-            "yes": "Only when someone drags me back to town.",
-            "no": "I prefer not to count."
+            "yes": "Только тогда, когда кто-то тянет меня обратно в город.",
+            "no": "Я предпочитаю не считать."
         },
-        "That sounds suspiciously familiar."
+        "Это звучит подозрительно знакомо."
     ],
     "dialogue.hunting.1": [
-        "Easy mobs or a bit of a challenge?",
+        "Легкие мобы или немного сложнее?",
         {
             "when": "cautious",
-            "yes": "Easy. A boring run still pays.",
-            "no": "A challenge. Within reason."
+            "yes": "Легко. Даже скучный рейд платит.",
+            "no": "Сложность. В разумных пределах."
         },
         {
             "when": "cautious",
-            "yes": "Hard to argue with a run you actually survive.",
-            "no": "\"Within reason\" does a lot of work there."
+            "yes": "Трудно спорить с тем, что вы действительно выживаете.",
+            "no": "\"В разумных пределах\" делает много работы там."
         }
     ],
     "dialogue.hunting.2": [
-        "How long before you get tired of the same hunting spot?",
+        "Сколько времени вы будете ждать, пока не устанете от одного и того же охотничьего места?",
         {
             "when": "social",
-            "yes": "Depends who is there. Good company helps.",
-            "no": "Usually right before it finally gets good."
+            "yes": "Зависит от того, кто там. Хорошая компания помогает.",
+            "no": "Обычно прямо перед тем, как это наконец станет хорошо."
         },
-        "So it is not just me, then."
+        "Так что не только я, так?"
     ],
     "dialogue.party.1": [
-        "What keeps you busy in a group?",
+        "Что вас занимает в группе?",
         "{reply}",
-        "Sounds like you have your hands full."
+        "Звучит так, будто у вас много дел."
     ],
     "dialogue.trade.1": [
-        "Next town trip, remind me not to stare at every shop.",
-        "That is a lot of responsibility to put on someone doing the same thing.",
-        "Fine. We are both hopeless."
+        "Следующий городской рейд, напомни мне не смотреть на каждый магазин.",
+        "Это очень большая ответственность, которую вы возлагаете на того, кто делает то же самое.",
+        "Хорошо. Мы оба безнадежны."
     ],
     "dialogue.recovery.1": [
-        "Still waiting on mana?",
-        "Yeah. It is taking its time.",
-        "No rush. I could use a minute too."
+        "Вы еще ждете маны?",
+        "Да. Это занимает свое время.",
+        "Нет спешки. Мне тоже нужно минуту."
     ],
     "dialogue.role.healer": [
-        "When people stop watching their health, I have to watch it for them."
+        "Когда люди перестают следить за здоровьем, мне приходится это делать за них."
     ],
     "dialogue.role.buffer": [
-        "Everyone remembers buffs about two steps after leaving town."
+        "Все помнят бонусы примерно на два шага после того, как покинули город."
     ],
     "dialogue.role.tank": [
-        "Mostly trying to keep the mobs looking at me."
+        "Попросту пытаюсь держать мобов на мне."
     ],
     "dialogue.role.archer": [
-        "Keeping my distance. Ideally more than the mobs would like."
+        "Держусь подальше. Идеально — больше, чем мобы хотели бы."
     ],
     "dialogue.role.dagger": [
-        "Getting behind things. Easier said than done."
+        "Задерживаюсь за спиной. Легче сказать, чем сделать."
     ],
     "global.death": [
-        "Well, that pull was a mistake.",
-        "Back to town the hard way. Should have backed off.",
-        "So much for \"just one more mob\".",
-        "Anyone else getting a little too brave today? I just paid for it.",
-        "That went badly. Taking a breather before round two."
+        "Ну, этот вызов был ошибкой.",
+        "Возвращаюсь в город тяжелым путем. Должен был отступить.",
+        "Так много «еще один моб».",
+        "Кто еще сегодня слишком дерзко? Я просто заплатил за это.",
+        "Это было плохо. Возьму перерыв перед вторым раундом."
     ],
     "global.break": [
-        "Anyone else on a town break?",
-        "One more run, then a break. Probably.",
-        "How often do you lot take a breather?",
-        "I keep saying five more minutes. You know how that goes.",
-        "Tempted to call it a day. Also tempted to do one more run.",
-        "A slow run still counts as a run, right?"
+        "Кто-нибудь еще отдыхает в городе?",
+        "Еще один рейд, потом перерыв. Вероятно.",
+        "Как часто вы все берете перерывы?",
+        "Я постоянно говорю «пять минут». Вы знаете, как это идет.",
+        "Хочу закончить день. Также хочу сделать еще один рейд.",
+        "Медленный рейд все равно считается рейдом, верно?"
     ],
     "global.roads": [
-        "Anyone actually enjoy the walk back to town?",
-        "The trip back always feels longer, somehow.",
-        "Do you save on gatekeepers or pay to skip the walk?",
-        "All this walking had better be good for something.",
-        "I swear the road gets longer when your bags are full.",
-        "The gatekeeper prices make walking sound much more appealing."
+        "Кто-нибудь на самом деле любит путь обратно в город?",
+        "Путь назад всегда кажется длиннее, как будто бы.",
+        "Вы экономите на сторожах или платите за пропуск пути?",
+        "Все это ходьба должна быть чем-то полезным.",
+        "Я клянусь, путь становится длиннее, когда рюкзаки заполнены.",
+        "Цены на сторожей делают ходьбу намного более привлекательной."
     ],
     "global.patience": [
-        "How do you lot stop yourselves checking every shop?",
-        "Saving for gear is testing my patience.",
-        "Anyone else spend longer choosing gear than actually using it?",
-        "Every upgrade I want seems to cost just a bit more than I have.",
-        "Trying to save adena. The shops are not helping.",
-        "At what point do you stop browsing and just buy the damn thing?"
+        "Как вы все останавливаетесь, чтобы не смотреть в каждый магазин?",
+        "Экономя на оружии — испытание моей терпения.",
+        "Кто-нибудь еще тратит больше времени на выбор оружия, чем на его использование?",
+        "Каждое улучшение, которое я хочу, стоит чуть больше, чем у меня есть.",
+        "Пытаюсь экономить Аден. Магазины не помогают.",
+        "Когда вы перестаете бродить и просто покупаете то, что нужно?"
     ],
     "global.company": [
-        "Quiet out here. How is everyone doing?",
-        "What is everyone working towards today?",
-        "How are the runs going today?",
-        "Anyone making progress, or are we all just wandering around?",
-        "What keeps you going: the next level or the next bit of gear?",
-        "Still out there, everyone?"
+        "Тихо здесь. Как все проходят?",
+        "Что вы все делаете сегодня?",
+        "Как идут рейды сегодня?",
+        "Кто-нибудь достиг прогресса или мы все просто бродим по округе?",
+        "Что вас вдохновляет: следующий уровень или следующее оружие?",
+        "Все еще здесь, каждый?"
     ],
     "reaction.global.death": [
-        "One of those runs, {name}?",
-        "Let's call it a learning experience."
+        "Один из этих рейдов, {name}?",
+        "Позвольте назвать это опытом."
     ],
     "reaction.global.break": [
-        "Taking it easy for a bit myself, {name}.",
-        "Can't argue with that. No rush."
+        "Отдыхаю немного и сам, {name}.",
+        "Не могу спорить с этим. Нет спешки."
     ],
     "reaction.global.roads": [
-        "{name}, the trick is not to think about how far you still have to walk.",
-        "Too late. I have been thinking about nothing else."
+        "{name}, секрет — не думать о том, сколько еще нужно пройти.",
+        "Поздно. Я думаю только об этом."
     ],
     "reaction.global.patience": [
         {
             "when": "cautious",
-            "yes": "{name}, I try not to look at anything I cannot afford.",
-            "no": "{name}, I keep telling myself the next run will pay for it."
+            "yes": "{name}, я стараюсь не смотреть на то, что я не могу позволить себе.",
+            "no": "{name}, я постоянно говорю себе, что следующий рейд заплатит за это."
         },
-        "Sounds familiar. Let me know when that starts working."
+        "Звучит знакомо. Сообщите мне, когда это начнет работать."
     ],
     "reaction.global.company": [
         {
             "when": "social",
-            "yes": "Still around, {name}. Trying to make the next gear upgrade hurt less.",
-            "no": "Just saving up for gear, {name}. Slowly."
+            "yes": "Все еще здесь, {name}. Пытаюсь сделать следующее улучшение менее болезненным.",
+            "no": "Просто накапливаю деньги на оружие, {name}. Медленно."
         },
-        "Yeah, those prices keep me busy too."
+        "Да, эти цены тоже занимают моё время."
     ],
     "reaction.local.gear": [
-        "Nice find, {name}. Going to try it out?",
-        "Of course. Hopefully before I start looking at the next one."
+        "Хорошая находка, {name}. Попробуете это?",
+        "Конечно. Надеюсь, до следующего."
     ],
     "reaction.local.price": [
-        "{name}, shopping is a dangerous hobby.",
-        "My purse certainly thinks so."
+        "{name}, шопинг — опасная привычка.",
+        "Мой кошелек точно так думает."
     ],
     "reaction.local.rest": [
-        "Rough run, {name}?",
-        "Just need a minute. I will be fine."
+        "Сложный рейд, {name}?",
+        "Просто нужен минута. Я буду в порядке."
     ],
     "reaction.local.rested": [
         {
             "when": "cautious",
-            "yes": "Take it steady this time, {name}.",
-            "no": "Good luck out there, {name}."
+            "yes": "Держитесь осторожно на этот раз, {name}.",
+            "no": "Удачи вам там, {name}."
         },
-        "Thanks. I will try to make it back in one piece."
+        "Спасибо. Попробую вернуться целым."
     ],
     "reaction.local.victory": [
-        "Save some enthusiasm for the next one, {name}.",
-        "No promises."
+        "Сохраните энтузиазм на следующий, {name}.",
+        "Нет обещаний."
     ],
     "reaction.local.revived": [
-        "Welcome back, {name}.",
-        "Thanks. Hoping to stay upright a bit longer this time."
+        "Добро пожаловать обратно, {name}.",
+        "Спасибо. Надеюсь, вернуться целым."
     ],
     "reaction.global.death.2": [
-        "Ouch, {name}. Time for a less ambitious run?",
-        "Maybe. My sense of ambition could use a rest."
+        "Ах, {name}. Время для менее амбициозного рейда?",
+        "Может быть. Моя амбиция может использовать отдых."
     ],
     "reaction.global.break.2": [
-        "You say that now, {name}. Then the next run starts looking tempting.",
-        "I know. I am a terrible judge of when to stop."
+        "Вы говорите это сейчас, {name}. Затем следующий рейд начинает выглядеть привлекательнее.",
+        "Я знаю. Я плохой судья того, когда остановиться."
     ],
     "reaction.global.roads.2": [
-        "{name}, at least the walk gives your purse time to recover.",
-        "Mine needs a much longer walk, apparently."
+        "{name}, по крайней мере, ходьба дает вашему кошельку время на восстановление.",
+        "Мне нужно намного более длинная прогулка, очевидно."
     ],
     "reaction.global.patience.2": [
-        "I know that feeling, {name}. There is always something just out of reach.",
-        "Exactly. Every time I save up, I spot something else."
+        "Я понимаю это чувство, {name}. Всегда есть что-то, что находится за пределами досягаемости.",
+        "Точно. Каждый раз, когда я накапливаю деньги, я замечаю еще что-то."
     ],
     "reaction.global.company.2": [
-        "Hanging in there, {name}. Taking things one run at a time.",
-        "That sounds like a decent plan."
+        "Продолжаю быть здесь, {name}. Делаю это по одному рейду за раз.",
+        "Это звучит как хороший план."
     ],
     "reaction.local.gear.2": [
-        "That should keep you happy for a while, {name}.",
-        "Until I see the next shiny thing, anyway."
+        "Это должно радовать вас некоторое время, {name}.",
+        "Пока я не увижу следующий блестящий предмет."
     ],
     "reaction.local.gear.3": [
-        "{name}, save some Adena for the shots too.",
-        "Good point. This shopping habit is getting expensive."
+        "{name}, оставьте немного Аден на пули тоже.",
+        "Хорошая мысль. Эта привычка шопинга становится дорогостоящей."
     ],
     "reaction.local.price.2": [
-        "I try not to look at my purse after shopping, {name}.",
-        "Hard to ignore when there is so little in it."
+        "Я стараюсь не смотреть на свой кошелек после шопинга, {name}.",
+        "Трудно игнорировать, когда там так мало."
     ],
     "reaction.local.rest.2": [
-        "Take your time, {name}. The mobs can wait.",
-        "Thanks, {responder}. They have had enough of me for a moment."
+        "Потратьте время, {name}. Мобы могут ждать.",
+        "Спасибо, {responder}. Им хватит на меня."
     ],
     "reaction.local.rested.2": [
-        "Back for another round, {name}?",
-        "Apparently I never learn."
+        "Еще один раунд, {name}?",
+        "Похоже, я никогда не учусь."
     ],
     "reaction.local.victory.2": [
-        "Getting confident there, {name}.",
-        "Only a little. Probably."
+        "Вы уверены в этом, {name}.",
+        "Только немного. Вероятно."
     ],
     "reaction.local.revived.2": [
-        "Still in one piece, {name}?",
-        "Close enough. Thanks for asking."
+        "Все еще целый, {name}?",
+        "Близко. Спасибо за вопрос."
     ]
 };
 
 
-// Each entry is [preferred voice, complete utterance]. Reply and close pools
-// share a topic, but each turn is chosen using its own speaker's personality.
+// Каждая запись — [предпочтительный голос, полное высказывание]. Ответы и закрытые пулы
+// используют одну тему, но каждый ход выбирается с учетом личности говорящего.
 const voices = {
     'party.raid.health': [
-        ['calm', 'Boss is at {hp}%. We are getting there.'],
-        ['driven', '{hp}% left. Keep the pressure on!'],
-        ['social', 'Down to {hp}%! Nice pace, everyone.'],
-        ['careful', 'Still {hp}% to go. Keep it steady.']
+        ['calm', 'Босс на {hp}%. Мы добираемся до него.'],
+        ['driven', '{hp}% осталось. Продолжайте давить!'],
+        ['social', 'Остается {hp}%! Отличная скорость, все!'],
+        ['careful', 'Еще {hp}% до конца. Держитесь.']
     ],
     'party.raid.finish': [
-        ['driven', 'Only {hp}% left! A little more!'],
-        ['social', '{hp}%! Come on, we are almost there!'],
-        ['careful', '{hp}% left. Stay sharp until it is down.'],
-        ['calm', 'Almost done. Just {hp}% to go.']
+        ['driven', 'Только {hp}% осталось! Еще немного!'],
+        ['social', '{hp}%! Давайте, мы почти туда!'],
+        ['careful', '{hp}% осталось. Будьте осторожны до конца.'],
+        ['calm', 'Почти закончилось. Остается {hp}%.']
     ],
     'party.raid.last-push': [
-        ['driven', 'Just {hp}%! Give it everything!'],
-        ['social', '{hp}%! One last push, everyone!'],
-        ['careful', 'Only {hp}%. No mistakes now.'],
-        ['calm', '{hp}% left. Nearly there.']
+        ['driven', 'Только {hp}%! Дайте все силы!'],
+        ['social', '{hp}%! Последняя толчка, все!'],
+        ['careful', 'Осталось только {hp}%. Нет ошибок теперь.'],
+        ['calm', '{hp}% осталось. Почти там.']
     ],
     'party.raid.tank': [
-        ['direct', 'I have the boss. Push harder, everyone!'],
-        ['loyal', 'Holding it here. Keep hitting!'],
-        ['calm', 'Boss is on me. Keep going.'],
-        ['social', 'I have its attention. Your turn, folks!']
+        ['direct', 'Я держу босса. Давайте еще сильнее, все!'],
+        ['loyal', 'Держу его здесь. Продолжайте ударять!'],
+        ['calm', 'Босс на мне. Продолжайте.'],
+        ['social', 'Его внимание на меня. Ваша очередь, ребята!']
     ],
     'party.raid.mana-ok': [
-        ['warm', 'Mana is looking good. I have the heals.'],
-        ['calm', 'Still plenty of mana. Keep it steady.'],
-        ['careful', 'Enough mana for now. We are doing fine.'],
-        ['social', 'Mana is fine over here. Keep going, everyone!']
+        ['warm', 'Мана выглядит хорошо. Я имею исцеления.'],
+        ['calm', 'Все еще достаточно маны. Держитесь.'],
+        ['careful', 'Достаточно маны на сейчас. Мы в порядке.'],
+        ['social', 'У меня все еще достаточно маны. Продолжайте, все!']
     ],
     'party.raid.mana-low': [
-        ['careful', 'Mana is getting low. Keep the damage on us down.'],
-        ['direct', 'Running low on mana. Watch your footing.'],
-        ['warm', 'Not much mana left. Be careful, everyone.'],
-        ['calm', 'Mana is low. Making these heals count.']
+        ['careful', 'Мана становится низкой. Сократите урон от нас.'],
+        ['direct', 'Недостаточно маны. Будьте осторожны.'],
+        ['warm', 'Не так много маны осталось. Будьте осторожны, все!'],
+        ['calm', 'Мана низкая. Сделаю эти исцеления по максимуму.']
     ],
     'party.raid.victory': [
-        ['social', 'Yes! Boss down! Nice work, everyone!'],
-        ['driven', 'There it goes! We did it!'],
-        ['warm', 'Boss is down. Well fought, everyone!'],
-        ['calm', 'That is the boss down. Good work.']
+        ['social', 'Да! Босс убит! Отличная работа, все!'],
+        ['driven', 'Вот он! Мы сделали это!'],
+        ['warm', 'Босс убит. Хорошая битва, все!'],
+        ['calm', 'Тот босс убит. Хорошая работа.']
     ],
     'party.raid.victory-reply': [
-        ['social', 'That was a good fight!'],
-        ['warm', 'Nice teamwork. Glad we stuck together.'],
-        ['driven', 'Ha! Worth every hit.'],
-        ['calm', 'Now I can breathe again.']
+        ['social', 'Это была хорошая битва!'],
+        ['warm', 'Хорошее командование. Надеюсь, мы все вместе.'],
+        ['driven', 'Ха! Заслужил каждый удар.'],
+        ['calm', 'Теперь я могу дышать снова.']
     ],
     'trade.sell': [
-        ['social', 'WTS {goods}. Come find me in {town}!'],
-        ['thrifty', 'WTS {goods}. Have a look in {town}.'],
-        ['driven', 'WTS {goods}. Selling in {town}.'],
-        ['warm', 'WTS {goods}. If you need some, I am in {town}.'],
-        ['calm', 'WTS {goods}. My shop is in {town}.'],
+        ['social', 'WTS {goods}. Приходите ко мне в {town}!'],
+        ['thrifty', 'WTS {goods}. Посмотрите в {town}.'],
+        ['driven', 'WTS {goods}. Продается в {town}.'],
+        ['warm', 'WTS {goods}. Если вам нужно, я здесь в {town}.'],
+        ['calm', 'WTS {goods}. Мой магазин в {town}.'],
         ['reserved', 'WTS {goods}. {town}.']
     ],
     'trade.buy': [
-        ['social', 'WTB {goods}. Bring them over to {town}!'],
-        ['thrifty', 'WTB {goods}. Buying in {town}.'],
-        ['driven', 'WTB {goods}. Find my buy shop in {town}.'],
-        ['warm', 'WTB {goods}. Got any spare? I am in {town}.'],
-        ['calm', 'WTB {goods}. My buy shop is in {town}.'],
+        ['social', 'WTB {goods}. Привезите их ко мне в {town}!'],
+        ['thrifty', 'WTB {goods}. Куплю в {town}.'],
+        ['driven', 'WTB {goods}. Найдите мой магазин покупки в {town}.'],
+        ['warm', 'WTB {goods}. Есть ли у вас что-нибудь? Я здесь в {town}.'],
+        ['calm', 'WTB {goods}. Мой магазин покупок в {town}.'],
         ['reserved', 'WTB {goods}. {town}.']
     ],
     'clan.joined': [
-        ['social', 'Hey everyone! Thanks for having me. How is the clan doing?'],
-        ['warm', 'Hi clan! Good to be here. Looking forward to playing with you all.'],
-        ['driven', 'Hey clan, thanks for the invite. Ready to get some levels with you.'],
-        ['thrifty', 'Hi everyone! Thanks for the invite. Hope we find some good loot together.'],
-        ['calm', 'Hello everyone. Glad to have found a clan to call home.'],
-        ['reserved', 'Hi clan. Thanks for letting me join.']
+        ['social', 'Привет, все! Спасибо за приглашение. Как идет клан?'],
+        ['warm', 'Привет, клан! Хорошо быть здесь. Надеюсь на хорошую игру с вами всеми.'],
+        ['driven', 'Привет, клан, спасибо за приглашение. Готов начать получать уровни вместе с вами.'],
+        ['thrifty', 'Привет, все! Спасибо за приглашение. Надеюсь найти хорошую добычу вместе.'],
+        ['calm', 'Привет, все. Рад найти клан, который можно назвать домом.'],
+        ['reserved', 'Привет, клан. Спасибо за то, что позволили присоединиться.']
     ],
     'clan.welcome': [
-        ['social', 'Hey {name}, welcome! Make yourself at home.'],
-        ['social', 'Welcome aboard, {name}! What are you working on?'],
-        ['warm', 'Hi {name}! Glad to have you with us.'],
-        ['warm', 'Welcome, {name}. Give us a shout if you need a hand.'],
-        ['driven', 'Welcome, {name}! Hope we get a good run together soon.'],
-        ['thrifty', 'Hey {name}, welcome. May your bags always be full.'],
-        ['calm', 'Good to see you here, {name}. Settle in.'],
-        ['reserved', 'Welcome, {name}.']
+        ['social', 'Привет, {name}! Добро пожаловать! Поставьте себя поудобнее.'],
+        ['social', 'Добро пожаловать на борт, {name}! Что вы делаете?'],
+        ['warm', 'Привет, {name}! Рад вас видеть здесь.'],
+        ['warm', 'Добро пожаловать, {name}. Скажите нам, если вам нужна помощь.'],
+        ['driven', 'Добро пожаловать, {name}! Надеюсь, мы сможем получить хорошие уровни вместе.'],
+        ['thrifty', 'Привет, {name}, добро пожаловать. Надеюсь, ваши сумки всегда будут полными.'],
+        ['calm', 'Хорошо видеть вас здесь, {name}. Установитесь.'],
+        ['reserved', 'Добро пожаловать, {name}.']
     ],
     'clan.goal_gear': [
-        ['social', 'Hey clan, I am looking for {item}. Let me know if you spot one.'],
-        ['thrifty', 'Looking for a decent deal on {item}. Any leads?'],
-        ['driven', '{item} is my next upgrade. Going to work towards it.'],
-        ['careful', 'Planning to get {item}. Keeping an eye out for a sensible price.'],
-        ['warm', 'If anyone comes across {item}, I would appreciate a heads-up.'],
-        ['reserved', 'Looking for {item}, if anyone sees one.']
+        ['social', 'Привет, клан! Ищу {item}. Сообщите мне, если увидите его.'],
+        ['thrifty', 'Ищу хорошую цену на {item}. Есть ли у кого-нибудь подсказки?'],
+        ['driven', '{item} — следующее улучшение. Пойду за ним.'],
+        ['careful', 'Планирую получить {item}. Слежу за разумной ценой.'],
+        ['warm', 'Если кто-нибудь найдет {item}, сообщите мне заранее.'],
+        ['reserved', 'Ищу {item}, если кто-нибудь увидит его.']
     ],
-    // Non-gear purchases include supplies as well as crafting inputs.
+    // Негарнитурные покупки включают снабжение, а также материалы для крафта.
     'clan.goal_material': [
-        ['social', 'Hey, I am looking to buy {item}. Anyone know a good seller?'],
-        ['thrifty', 'Shopping around for {item}. Trying to find a good price.'],
-        ['driven', 'Need {item}. Going to look for some.'],
-        ['careful', 'Looking for {item}. Comparing prices before I buy.'],
-        ['warm', 'Could use a lead on where to buy {item}, if anyone knows.'],
-        ['reserved', 'Looking to buy {item}.']
+        ['social', 'Привет, ищу {item}. Кто-нибудь знает хорошего продавца?'],
+        ['thrifty', 'Ищу {item}. Пытаюсь найти хорошую цену.'],
+        ['driven', 'Нужен {item}. Пойду за ним.'],
+        ['careful', 'Ищу {item}. Сравниваю цены перед покупкой.'],
+        ['warm', 'Могу ли я получить подсказку, где купить {item}, если кто-нибудь знает?'],
+        ['reserved', 'Ищу {item}.']
     ],
     'clan.goal_level': [
-        ['social', 'Working towards level {level}. Anyone else heading out to level?'],
-        ['driven', 'Level {level} is the next target. Back to work.'],
-        ['careful', 'Going to work towards level {level}, one safe run at a time.'],
-        ['calm', 'Taking my time getting to level {level}.'],
-        ['warm', 'Aiming for level {level}. Good luck with your runs too.'],
-        ['reserved', 'Working on level {level}.']
+        ['social', 'Работаю над уровнем {level}. Кто еще идет за этим?'],
+        ['driven', 'Уровень {level} — следующая цель. Возвращайтесь к работе.'],
+        ['careful', 'Пойду по одному безопасному рейду, пока не достигну уровня {level}.'],
+        ['calm', 'Возьму время, чтобы достичь уровня {level}.'],
+        ['warm', 'Цель — уровень {level}. Удачи вам с вашими рейдами тоже.'],
+        ['reserved', 'Работаю над уровнем {level}.']
     ],
     'clan.goal_adena': [
-        ['social', 'Time to earn some adena. Anyone else saving up?'],
-        ['thrifty', 'Building the purse back up. Need to keep more of what I earn.'],
-        ['driven', 'Going to focus on earning adena for a while.'],
-        ['careful', 'Working on an adena reserve before spending more.'],
-        ['calm', 'A few steady runs for the purse. No hurry.'],
-        ['reserved', 'Saving up some adena.']
+        ['social', 'Пора зарабатывать Аден. Кто еще накапливает?'],
+        ['thrifty', 'Восстанавливаю кошелек. Нужно сохранить больше, чем я зарабатываю.'],
+        ['driven', 'Фокусируюсь на заработке Аден в ближайшее время.'],
+        ['careful', 'Работаю над резервом Аден перед тем, как тратить еще больше.'],
+        ['calm', 'Несколько стабильных рейдов для кошелька. Нет спешки.'],
+        ['reserved', 'Сохраняю немного Аден.']
     ],
     'clan.struggling_solo': [
-        ['warm', 'Died a few times lately. Could someone take me along for some leveling?'],
-        ['social', 'Anyone got room in a leveling party? My solo runs keep ending badly.'],
-        ['careful', 'Too many deaths lately. I could use a safer run with a party.'],
-        ['driven', 'Not making much progress with all these deaths. Anyone need another for leveling?'],
-        ['weary', 'Getting tired of dying. Could really use a leveling party.'],
-        ['reserved', 'Rough time leveling. Died a few times. Any room in a party?']
+        ['warm', 'Умер несколько раз недавно. Кто-нибудь может взять меня за уровень?'],
+        ['social', 'Кто-нибудь имеет место в группе для уровня? Мои одиночные рейды заканчиваются плохо.'],
+        ['careful', 'Слишком много смертей. Мне нужна безопасная группа для уровня.'],
+        ['driven', 'Не получаю много прогресса из-за этих смертей. Кто-нибудь может помочь нашей группе?'],
+        ['weary', 'Устал от смертей. Нужно немного помощи в уровне.'],
+        ['reserved', 'Сложное время для уровня. Умер несколько раз. Есть ли место в группе?']
     ],
     'clan.task_hunt': [
-        ['warm', 'Clan hunt for {item}: heading out with {name}.'],
-        ['driven', 'Gathering {item} for the clan with {name}.'],
-        ['calm', 'Off to collect {item} for the clan with {name}.']
+        ['warm', 'Клановая охота за {item}: иду с {name}.'],
+        ['driven', 'Собираю {item} для клана с {name}.'],
+        ['calm', 'Иду собирать {item} для клана с {name}.']
     ],
     'clan.task_spoil': [
-        ['warm', 'Clan spoil run for {item}: heading out with {name}.'],
-        ['driven', 'Going to spoil {item} for the clan with {name}.'],
-        ['calm', 'Spoiling {item} for our clan craft with {name}.']
+        ['warm', 'Клановая охота за {item}: иду с {name}.'],
+        ['driven', 'Пойду разграбить {item} для клана с {name}.'],
+        ['calm', 'Разграбляю {item} для нашего клана с {name}.']
     ],
     'clan.party_help': [
-        ['warm', 'Of course, {name}. Come along, we have room for you.'],
-        ['social', '{name}, come join us. Let us level together.'],
-        ['careful', 'Come along, {name}. We will take it steady together.'],
-        ['driven', '{name}, you are with us now. Let us get some leveling done.'],
-        ['calm', 'Sure, {name}. Come along for a few runs together.'],
-        ['reserved', '{name}, join us. There is room for you.']
+        ['warm', 'Конечно, {name}. Приходите, у нас есть место для вас.'],
+        ['social', '{name}, присоединяйтесь к нам. Давайте поднимем уровень вместе.'],
+        ['careful', 'Приходите, {name}. Мы будем идти медленно вместе.'],
+        ['driven', '{name}, вы с нами теперь. Давайте сделаем несколько уровней.'],
+        ['calm', 'Конечно, {name}. Приходите за несколькими рейдами вместе.'],
+        ['reserved', '{name}, присоединяйтесь к нам. У нас есть место для вас.']
     ],
     'clan.struggling_group': [
-        ['warm', 'I keep dying on these runs. Could someone help us out?'],
-        ['social', 'Having a rough time even in a group. Anyone able to lend a hand?'],
-        ['careful', 'Too many deaths on these runs. Could use some help making them safer.'],
-        ['driven', 'Losing too much time to deaths. Anyone able to help our group level?'],
-        ['weary', 'Down again. These runs are wearing me out. Could someone give us a hand?'],
-        ['reserved', 'Dying too often in these runs. Our group could use a hand.']
+        ['warm', 'Я умираю на этих рейдах. Кто-нибудь может помочь нам?'],
+        ['social', 'Сложно даже в группе. Кто-нибудь может помочь?'],
+        ['careful', 'Слишком много смертей на этих рейдах. Нужна помощь, чтобы сделать их безопаснее.'],
+        ['driven', 'Потеряю слишком много времени из-за смертей. Кто-нибудь может помочь нашей группе?'],
+        ['weary', 'Еще раз умер. Эти рейды меня выматывают. Кто-нибудь может помочь нам?'],
+        ['reserved', 'Умираю слишком часто на этих рейдах. Нам нужна помощь.']
     ],
     'clan.warehouse': [
-        ['warm', 'Took {item} from the clan warehouse. Thanks for putting it there.'],
-        ['social', 'Found {item} in the clan warehouse and took it. Thanks, clan!'],
-        ['thrifty', 'Picked up {item} from the clan warehouse. Saved me a shopping trip.'],
-        ['driven', 'Took {item} from the clan warehouse. Looking forward to using it.'],
-        ['calm', 'Collected {item} from the clan warehouse. That will come in handy.'],
-        ['reserved', 'Took {item} from the clan warehouse.']
+        ['warm', 'Взял {item} из кланового склада. Спасибо, что поставили его там.'],
+        ['social', 'Нашел {item} в клановом складе и взял. Спасибо, клан!'],
+        ['thrifty', 'Взял {item} из кланового склада. Это сэкономило мне поездку за покупками.'],
+        ['driven', 'Взял {item} из кланового склада. Надеюсь использовать его.'],
+        ['calm', 'Собрал {item} из кланового склада. Это пригодится.'],
+        ['reserved', 'Взял {item} из кланового склада.']
     ],
     'town.gear': [
-        ['thrifty', 'Bought {item} from {seller}. Now it needs to earn its price.'],
-        ['driven', 'Finally bought {item} from {seller}. Looking forward to trying it.'],
-        ['careful', 'Picked up {item} from {seller}. Hope I chose well.'],
-        ['social', 'Could not resist {item} at {seller}\'s shop.'],
-        ['calm', 'Got {item} from {seller}. That will do for now.'],
-        ['reserved', 'Bought {item}. Found it at {seller}\'s.']
+        ['thrifty', 'Купил {item} у {seller}. Теперь нужно, чтобы он окупился.'],
+        ['driven', 'Наконец купил {item} у {seller}. Надеюсь попробовать его.'],
+        ['careful', 'Взял {item} у {seller}. Надеюсь, я выбрал хорошо.'],
+        ['social', 'Не мог сопротивляться {item} в магазине {seller}.'],
+        ['calm', 'Получил {item} у {seller}. Это будет достаточно на сегодня.'],
+        ['reserved', 'Купил {item}. Нашел его у {seller}.']
     ],
     'town.price': [
-        ['thrifty', 'Not paying that much for {item}.'],
-        ['direct', '{item} at that price? No thanks.'],
-        ['careful', 'Need a better price on {item}. I want something left in reserve.'],
-        ['weary', 'Even {item} is too expensive today.'],
-        ['calm', 'I can wait for a better deal on {item}.'],
-        ['reserved', '{item} costs too much here.']
+        ['thrifty', 'Не платить столько за {item}.'],
+        ['direct', '{item} по такой цене? Нет, спасибо.'],
+        ['careful', 'Нужна лучшая цена на {item}. Хочу оставить немного резерва.'],
+        ['weary', 'Даже {item} сегодня слишком дорого.'],
+        ['calm', 'Могу подождать лучшей цены на {item}.'],
+        ['reserved', '{item} здесь стоит слишком много.']
     ],
     'global.hunting': [
-        ['careful', 'I would rather have a boring run than a messy one.'],
-        ['daring', 'Ever get tempted to try a much harder hunting spot?'],
-        ['driven', 'I keep wondering if there is a faster way to the next level.'],
-        ['thrifty', 'A good hunting spot has to pay for the supplies.'],
-        ['social', 'What makes a spot worth staying at for you?'],
-        ['calm', 'A familiar spot suits me. I can settle into the run.']
+        ['careful', 'Лучше иметь скучный рейд, чем неприятный.'],
+        ['daring', 'Когда вы получаете соблазн попробовать гораздо более сложное охотничье место?'],
+        ['driven', 'Я постоянно думаю, есть ли быстрый способ к следующему уровню.'],
+        ['thrifty', 'Хорошее охотничьее место должно платить за расходы на снабжение.'],
+        ['social', 'Что делает место достойным для того, чтобы вы оставались там?'],
+        ['calm', 'Знакомое место подходит мне. Я могу привыкнуть к рейду.']
     ],
     'reaction.global.hunting.reply': [
-        ['careful', 'I like knowing I can get out if a pull goes wrong, {name}.'],
-        ['daring', 'A little risk keeps it interesting, {name}.'],
-        ['driven', 'I want to see that level moving, {name}.'],
-        ['thrifty', 'It is the supply bill I watch, {name}.'],
-        ['loyal', 'Depends who is there with you, {name}.'],
-        ['reserved', 'Something I can manage alone, {name}.']
+        ['careful', 'Я предпочитаю иметь возможность уйти, если рейд пойдет не так, {name}.'],
+        ['daring', 'Немного риска делает это интересным, {name}.'],
+        ['driven', 'Хочу увидеть этот уровень, {name}.'],
+        ['thrifty', 'Это расходы на снабжение, {name}.'],
+        ['loyal', 'Зависит от того, кто с вами, {name}.'],
+        ['reserved', 'Что-то, что я могу сделать сам, {name}.']
     ],
     'reaction.global.hunting.close': [
-        ['careful', 'I would still rather leave a little room for mistakes.'],
-        ['daring', 'I get restless when every pull feels the same.'],
-        ['driven', 'Always feels like I could be making more progress.'],
-        ['thrifty', 'No sense hunting all day just to pay for the shots.'],
-        ['social', 'Good company makes even a familiar spot feel different.'],
-        ['calm', 'As long as the run is going somewhere, I am happy.']
+        ['careful', 'Я бы предпочел оставить немного места для ошибок.'],
+        ['daring', 'Мне становится скучно, когда каждый рейд одинаковый.'],
+        ['driven', 'Всегда чувствую, что могу сделать больше прогресса.'],
+        ['thrifty', 'Нет смысла охотиться весь день, чтобы платить за пули.'],
+        ['social', 'Хорошая компания делает даже знакомое место другим.'],
+        ['calm', 'Пока рейд идет в какую-то сторону, я доволен.']
     ],
     'local.rest': [
-        ['careful', 'Not risking another pull without a breather.'],
-        ['driven', 'Quick break. Still plenty I want to get done.'],
-        ['calm', 'Good time to sit down for a bit.'],
-        ['weary', 'That took more out of me than I expected.'],
-        ['social', 'Anyone else need a minute?'],
-        ['reserved', 'Need a breather.']
+        ['careful', 'Не рискую еще одним рейдом без перерыва.'],
+        ['driven', 'Краткий перерыв. Все еще много дел.'],
+        ['calm', 'Хорошее время, чтобы отдохнуть немного.'],
+        ['weary', 'Это вышло из меня больше, чем я ожидал.'],
+        ['social', 'Кто-нибудь еще хочет минуту?'],
+        ['reserved', 'Нужен перерыв.']
     ],
     'local.rested': [
-        ['careful', 'Ready. Keeping the next pulls manageable.'],
-        ['driven', 'Right. Back to making progress.'],
-        ['calm', 'That helped. Ready for another run.'],
-        ['daring', 'All right, let us see what I can take.'],
-        ['social', 'Back at it. See you around!'],
-        ['reserved', 'Ready again.']
+        ['careful', 'Готово. Держу следующие рейды управляемыми.'],
+        ['driven', 'Хорошо. Возвращаюсь к делам.'],
+        ['calm', 'Это помогло. Готов к следующему рейду.'],
+        ['daring', 'Все хорошо, давайте посмотрим, что я могу взять.'],
+        ['social', 'Назад на путь. До встречи!'],
+        ['reserved', 'Готов снова.']
     ],
     'local.victory': [
-        ['careful', 'Good. Still keeping an eye on the next pull.'],
-        ['driven', 'That is the pace I wanted.'],
-        ['calm', 'Happy with that one.'],
-        ['daring', 'Could probably handle a bit more.'],
-        ['social', 'There we go!'],
-        ['reserved', 'Done.']
+        ['careful', 'Хорошо. Все еще следую за следующим рейдом.'],
+        ['driven', 'Это то, что я хотел.'],
+        ['calm', 'Наслаждаюсь этим.'],
+        ['daring', 'Могу взять немного больше.'],
+        ['social', 'Вот так!'],
+        ['reserved', 'Готово.']
     ],
     'local.revived': [
-        ['careful', 'Back. Getting properly ready before I head out.'],
-        ['driven', 'Still have a level to chase.'],
-        ['calm', 'Fresh start. No point dwelling on it.'],
-        ['weary', 'Really do not want to do that again.'],
-        ['social', 'Still here, somehow.'],
-        ['reserved', 'Back on my feet.']
+        ['careful', 'Назад. Готовиться должным образом перед тем, как уйти.'],
+        ['driven', 'Еще один уровень за мной.'],
+        ['calm', 'Свежий старт. Нет смысла думать об этом.'],
+        ['weary', 'Вовсе не хочу делать это снова.'],
+        ['social', 'Все еще здесь, каким-то образом.'],
+        ['reserved', 'Назад на ногах.']
     ],
     'global.death': [
-        ['calm', 'Bad pull. It happens.'],
-        ['weary', 'Ugh. All that running, and I still ended up dead.'],
-        ['careful', 'Should have left myself a way out of that pull.'],
-        ['daring', 'That was one mob too many. Nearly had it, though.'],
-        ['direct', 'Fine. That pull was my fault.'],
-        ['social', 'Anyone else finding out their limits the painful way? I just did.'],
-        ['reserved', 'Dead. Not my best run.'],
-        ['driven', 'Lost that round. Still want to get it right.']
+        ['calm', 'Плохой рейд. Это происходит.'],
+        ['weary', 'Ух ты. Все это бегание и я все еще умер.'],
+        ['careful', 'Должен был оставить себе выход из этого рейда.'],
+        ['daring', 'Это было слишком много мобов. Почти, но не совсем.'],
+        ['direct', 'Хорошо. Этот рейд — моя вина.'],
+        ['social', 'Кто еще узнал свои пределы таким болезненным способом? Я только что это сделал.'],
+        ['reserved', 'Мертв. Не мой лучший рейд.'],
+        ['driven', 'Потерял этот раунд. Все равно хочу сделать это правильно.']
     ],
     'global.break': [
-        ['social', 'Anyone else taking it slow today?'],
-        ['reserved', 'Some days a quiet run is enough.'],
-        ['careful', 'A short break beats making a stupid mistake.'],
-        ['driven', 'I never know when to stop. There is always another level to chase.'],
-        ['calm', 'No hurry today. The mobs will still be there.'],
-        ['weary', 'How do people keep going for hours?'],
-        ['daring', 'Taking it easy sounds good until the next pull.'],
-        ['warm', 'Hope you lot are remembering to take a breather.']
+        ['social', 'Кто еще отдыхает сегодня?'],
+        ['reserved', 'Некоторые дни тихий рейд — достаточно.'],
+        ['careful', 'Краткий перерыв лучше, чем глупая ошибка.'],
+        ['driven', 'Я никогда не знаю, когда остановиться. Всегда есть следующий уровень.'],
+        ['calm', 'Нет спешки сегодня. Мобы все еще будут там.'],
+        ['weary', 'Как люди продолжают идти часами?'],
+        ['daring', 'Отдыхать — хорошо, пока не начнется следующий рейд.'],
+        ['warm', 'Надеюсь, вы все помните о том, чтобы делать перерывы.']
     ],
     'global.roads': [
-        ['thrifty', 'Gatekeeper or walking? My purse always votes walking.'],
-        ['driven', 'Wish the walk back counted towards the next level.'],
-        ['calm', 'I do not mind the roads. Gives me time to think.'],
-        ['weary', 'The road back to town never seems to end.'],
-        ['social', 'What do you lot do to make the long walks less boring?'],
-        ['reserved', 'Long walks. At least they are quiet.'],
-        ['careful', 'A familiar road beats an exciting shortcut.'],
-        ['daring', 'Half the fun of a shortcut is finding out if it was a terrible idea.']
+        ['thrifty', 'Стражник или путь? Мой кошелек всегда голосует за путь.'],
+        ['driven', 'Жаль, что путь назад считается следующим уровнем.'],
+        ['calm', 'Мне не нравится дорога. Дает мне время думать.'],
+        ['weary', 'Путь обратно в город никогда не кончается.'],
+        ['social', 'Что вы делаете, чтобы сделать долгие пути менее скучными?'],
+        ['reserved', 'Долгий путь. По крайней мере, тихо.'],
+        ['careful', 'Знакомая дорога лучше, чем непредсказуемый короткий путь.'],
+        ['daring', 'Половина веселья от короткого пути — это узнать, была ли это плохая идея.']
     ],
     'global.patience': [
-        ['thrifty', 'The trick to saving adena is apparently never looking at shops.'],
-        ['driven', 'Every upgrade just makes me want the next one.'],
-        ['careful', 'I spend more time comparing gear than buying it.'],
-        ['social', 'Anyone else have a shopping list longer than their purse can handle?'],
-        ['reserved', 'Good gear. Bad prices.'],
-        ['weary', 'Everything worth buying seems just out of reach.'],
-        ['calm', 'A little closer to decent gear each run. That will do.'],
-        ['direct', 'Cheap is only a bargain if you actually use it.']
+        ['thrifty', 'Трюк экономить Аден — никогда не смотреть в магазины.'],
+        ['driven', 'Каждое улучшение заставляет меня хотеть следующее.'],
+        ['careful', 'Я трачу больше времени на сравнение оружия, чем на его покупку.'],
+        ['social', 'Кто-нибудь еще имеет список покупок длиннее своего кошелька?'],
+        ['reserved', 'Хорошее оружие. Плохая цена.'],
+        ['weary', 'Все, что стоит купить, кажется за пределами досягаемости.'],
+        ['calm', 'Немного ближе к хорошему оружию каждый рейд. Это достаточно.'],
+        ['direct', 'Дешево — только выгодно, если вы действительно используете его.']
     ],
     'global.company': [
-        ['social', 'How is everyone doing out there?'],
-        ['warm', 'Hope the runs are treating you lot well today.'],
-        ['loyal', 'A good regular party is worth more than a perfect hunting spot.'],
-        ['reserved', 'Still people out there?'],
-        ['driven', 'What are you all chasing next: a level or new gear?'],
-        ['thrifty', 'Anyone else measuring progress by the adena left after supplies?'],
-        ['calm', 'Some days just making a little progress is enough.'],
-        ['direct', 'Good company makes even a slow run worthwhile.']
+        ['social', 'Как все проходят?'],
+        ['warm', 'Надеюсь, рейды вам всем хорошо идут сегодня.'],
+        ['loyal', 'Хорошая регулярная группа стоит больше, чем идеальное охотничьее место.'],
+        ['reserved', 'Все еще люди здесь?'],
+        ['driven', 'Что вы все ищете: следующий уровень или новое оружие?'],
+        ['thrifty', 'Кто-нибудь еще измеряет прогресс по количеству Аден, оставшихся после снабжения?'],
+        ['calm', 'Некоторые дни достаточно маленького прогресса.'],
+        ['direct', 'Хорошая компания делает даже медленный рейд ценным.']
     ],
     'reaction.global.death.reply': [
-        ['warm', 'Ouch, {name}. Happens to everyone.'],
-        ['careful', '{name}, leave yourself an escape route next time.'],
-        ['direct', 'Smaller pulls, {name}. You cannot spend adena while dead.'],
-        ['calm', 'One bad run, {name}. You will get it back.'],
-        ['daring', 'At least you found the limit, {name}.'],
-        ['reserved', 'Rough one, {name}.']
+        ['warm', 'Ах, {name}. Это происходит всем.'],
+        ['careful', '{name}, оставьте себе выход из следующего.'],
+        ['direct', 'Меньшие рейды, {name}. Вы не можете тратить Аден, когда мертв.'],
+        ['calm', 'Один плохой рейд, {name}. Вы вернетесь.'],
+        ['daring', 'По крайней мере вы нашли свой предел, {name}.'],
+        ['reserved', 'Плохо, {name}.']
     ],
     'reaction.global.death.close': [
-        ['calm', 'Yeah. One bad run is not the end of it.'],
-        ['weary', 'I know. Just annoyed with myself.'],
-        ['careful', 'Going to give those pulls a little more room.'],
-        ['driven', 'Still want another go. With a better plan.'],
-        ['warm', 'Thanks, {responder}. Needed to hear another voice.'],
-        ['reserved', 'Yeah. Lesson learned.']
+        ['calm', 'Да. Один плохой рейд — это не конец.'],
+        ['weary', 'Я знаю. Просто разочарован самим собой.'],
+        ['careful', 'Попробую дать этим рейдам немного больше места.'],
+        ['driven', 'Все равно хочу еще один. С лучшим планом.'],
+        ['warm', 'Спасибо, {responder}. Нужно было услышать другой голос.'],
+        ['reserved', 'Да. Урок выучен.']
     ],
     'reaction.global.break.reply': [
-        ['social', 'Same problem here, {name}. Always one more thing to do.'],
-        ['warm', 'Go at your own pace, {name}.'],
-        ['driven', '{name}, the next level is a pretty good reason to keep going.'],
-        ['calm', 'Nothing wrong with a slow day, {name}.'],
-        ['careful', 'Tired runs get expensive, {name}.'],
-        ['reserved', 'No rush, {name}.']
+        ['social', 'То же самое и у меня, {name}. Всегда есть еще что-то, на что можно пойти.'],
+        ['warm', 'Идите со своим темпом, {name}.'],
+        ['driven', '{name}, следующий уровень — это хорошая причина продолжать.'],
+        ['calm', 'Нет ничего плохого в медленном дне, {name}.'],
+        ['careful', 'Слишком много рейдов — дорого, {name}.'],
+        ['reserved', 'Не спешите, {name}.']
     ],
     'reaction.global.break.close': [
-        ['driven', 'That next level is hard to put out of my head.'],
-        ['calm', 'I will see how I feel. No need to force it.'],
-        ['weary', 'My enthusiasm could use a refill.'],
-        ['social', 'Glad I am not the only one thinking about this.'],
-        ['careful', 'Better to stop before the stupid mistakes start.'],
-        ['reserved', 'We will see.']
+        ['driven', 'Этот следующий уровень трудно выгнать из головы.'],
+        ['calm', 'Я посмотрю, как себя чувствую. Нет смысла заставлять это.'],
+        ['weary', 'Моей энтузиазм может использовать перезарядку.'],
+        ['social', 'Хорошо, что я не один в этом.'],
+        ['careful', 'Лучше остановиться до того, как начнутся глупые ошибки.'],
+        ['reserved', 'Посмотрим.']
     ],
     'reaction.global.roads.reply': [
-        ['thrifty', '{name}, I just think about the adena I am saving.'],
-        ['social', 'Talking makes the road shorter, {name}. Well, almost.'],
-        ['calm', 'I like a bit of quiet between runs, {name}.'],
-        ['direct', 'Time is worth something too, {name}.'],
-        ['careful', 'Getting there in one piece is good enough for me, {name}.'],
-        ['reserved', 'Plenty of time to think, {name}.']
+        ['thrifty', '{name}, я просто думаю об Адене, который я сохраняю.'],
+        ['social', 'Разговор делает дорогу короче, {name}. Почти.'],
+        ['calm', 'Мне нравится немного тишины между рейдами, {name}.'],
+        ['direct', 'Время стоит что-то, {name}.'],
+        ['careful', 'Получить целое место — это достаточно для меня, {name}.'],
+        ['reserved', 'У меня есть время на размышления, {name}.']
     ],
     'reaction.global.roads.close': [
-        ['thrifty', 'Still cannot talk myself into paying for every trip.'],
-        ['driven', 'I would rather spend that time hunting.'],
-        ['social', 'At least the chat keeps the road interesting.'],
-        ['calm', 'Could be worse. There is no rush.'],
-        ['weary', 'Still feels like I spend half my life on the road.'],
-        ['careful', 'I will take a dull trip over a nasty surprise.']
+        ['thrifty', 'Не могу убедиться, что я не платил за каждый путь.'],
+        ['driven', 'Я бы предпочел потратить это время на охоту.'],
+        ['social', 'По крайней мере, разговор делает дорогу интереснее.'],
+        ['calm', 'Может быть хуже. Нет спешки.'],
+        ['weary', 'Почти чувствую, что я провожу половину жизни на дороге.'],
+        ['careful', 'Я предпочитаю тихий путь перед неприятным сюрпризом.']
     ],
     'reaction.global.patience.reply': [
-        ['thrifty', '{name}, I compare the price with how many runs it will cost me.'],
-        ['driven', 'The upgrade is the point, {name}. Something to work for.'],
-        ['warm', 'You will get there, {name}. Bit by bit.'],
-        ['careful', 'Keep enough for supplies, {name}. Shiny gear can wait.'],
-        ['calm', 'No need to buy it all today, {name}.'],
-        ['direct', 'Buy what makes the next run better, {name}. Ignore the rest.']
+        ['thrifty', '{name}, я сравниваю цену с тем, сколько рейдов мне это стоит.'],
+        ['driven', 'Улучшение — цель, {name}. Что-то, на что можно работать.'],
+        ['warm', 'Вы добьетесь этого, {name}. Постепенно.'],
+        ['careful', 'Сохраните немного для снабжения, {name}. Хорошее оружие может ждать.'],
+        ['calm', 'Нет необходимости покупать все сегодня, {name}.'],
+        ['direct', 'Покупайте то, что делает следующий рейд лучше, {name}. Игнорируйте остальное.']
     ],
     'reaction.global.patience.close': [
-        ['thrifty', 'I want to like the price as much as the item.'],
-        ['driven', 'Once I get this upgrade, the next one will start bothering me.'],
-        ['careful', 'I should probably leave myself a supply budget.'],
-        ['calm', 'I can wait. It gives me something to aim for.'],
-        ['weary', 'Would be nice to afford something without doing the sums first.'],
-        ['social', 'Good to know I am not the only one counting every adena.']
+        ['thrifty', 'Хочу любить цену так же, как и сам предмет.'],
+        ['driven', 'После того, как я получу это улучшение, следующее начнет беспокоить меня.'],
+        ['careful', 'Я должен оставить себе бюджет на снабжение.'],
+        ['calm', 'Могу подождать. Это дает мне цель.'],
+        ['weary', 'Было бы приятно позволить себе что-то, не считая суммы впереди.'],
+        ['social', 'Хорошо знать, что я не один в том, чтобы считать каждый Аден.']
     ],
     'reaction.global.company.reply': [
-        ['social', 'Still here, {name}. Always glad of a bit of chat.'],
-        ['reserved', 'Still going, {name}.'],
-        ['warm', 'Hope your runs go well too, {name}.'],
-        ['driven', 'Another level is the plan, {name}. Then probably another.'],
-        ['thrifty', 'Trying to finish richer than I started, {name}.'],
-        ['loyal', 'Good people make the runs worth it, {name}.']
+        ['social', 'Все еще здесь, {name}. Всегда рад разговору.'],
+        ['reserved', 'Все еще иду, {name}.'],
+        ['warm', 'Надеюсь, вам тоже хорошо идут рейды, {name}.'],
+        ['driven', 'Следующий уровень — план, {name}. Затем, вероятно, еще один.'],
+        ['thrifty', 'Пытаюсь закончить богаче, чем начал, {name}.'],
+        ['loyal', 'Хорошие люди делают рейды ценными, {name}.']
     ],
     'reaction.global.company.close': [
-        ['social', 'Good to hear from someone out there.'],
-        ['reserved', 'Good luck with it.'],
-        ['warm', 'Hope it goes your way, {responder}.'],
-        ['driven', 'Back to making some progress, then.'],
-        ['calm', 'One run at a time. That works for me.'],
-        ['loyal', 'People you can rely on make a difference.']
+        ['social', 'Хорошо слышать от кого-то извне.'],
+        ['reserved', 'Удачи с этим.'],
+        ['warm', 'Надеюсь, вам повезет, {responder}.'],
+        ['driven', 'Возвращаюсь к делам.'],
+        ['calm', 'Один рейд за раз. Это подходит мне.'],
+        ['loyal', 'Люди, на которых можно положиться, важны.']
     ],
     'reaction.local.gear.reply': [
-        ['warm', 'Nice find, {name}. Hope it serves you well.'],
-        ['thrifty', '{name}, did you leave anything in the purse for supplies?'],
-        ['driven', 'Now put it to work, {name}.'],
-        ['careful', 'Try it on something manageable first, {name}.'],
-        ['social', 'All right, {name}! Nothing like a new bit of gear.'],
-        ['reserved', 'Looks useful, {name}.']
+        ['warm', 'Хорошая находка, {name}. Надеюсь, она вам пригодится.'],
+        ['thrifty', '{name}, оставили ли вы что-нибудь в кошельке на снабжение?'],
+        ['driven', 'Теперь используйте это, {name}.'],
+        ['careful', 'Попробуйте его на чем-то умеренном, {name}.'],
+        ['social', 'Отлично, {name}! Ничего лучше, чем новое оружие.'],
+        ['reserved', 'Видится полезным, {name}.']
     ],
     'reaction.local.gear.close': [
-        ['thrifty', 'Going to make it earn its price.'],
-        ['driven', 'Looking forward to putting it through a few runs.'],
-        ['careful', 'I will get a feel for it before trying anything ambitious.'],
-        ['social', 'Probably going to stare at it for another minute first.'],
-        ['warm', 'Thanks, {responder}. Hope it was a good choice.'],
-        ['reserved', 'We will see how it does.']
+        ['thrifty', 'Пойду заработаю его цену.'],
+        ['driven', 'Жду, чтобы использовать его в нескольких рейдах.'],
+        ['careful', 'Сначала посмотрю, как он работает, прежде чем пробовать что-то сложное.'],
+        ['social', 'Возможно, еще минуту посмотрю на него.'],
+        ['warm', 'Спасибо, {responder}. Надеюсь, это было хорошим выбором.'],
+        ['reserved', 'Посмотрим, как он будет работать.']
     ],
     'reaction.local.price.reply': [
-        ['thrifty', 'Walk away, {name}. There will be another seller.'],
-        ['careful', 'Keep a little in reserve, {name}.'],
-        ['warm', 'Yeah, {name}. Supplies can really eat into a run.'],
-        ['direct', 'A bad price is a bad price, {name}.'],
-        ['calm', 'No hurry to buy, {name}.'],
-        ['reserved', 'Not worth it, {name}.']
+        ['thrifty', 'Уходите, {name}. Будет еще один продавец.'],
+        ['careful', 'Сохраняйте немного резерва, {name}.'],
+        ['warm', 'Да, {name}. Снабжение может сильно съесть на рейде.'],
+        ['direct', 'Плохая цена — плохая цена, {name}.'],
+        ['calm', 'Нет спешки покупать, {name}.'],
+        ['reserved', 'Не того стоит, {name}.']
     ],
     'reaction.local.price.close': [
-        ['thrifty', 'Going to compare a few more prices.'],
-        ['driven', 'I want to get back to hunting, but not at any price.'],
-        ['careful', 'I would rather keep a reserve than empty my purse.'],
-        ['weary', 'Feels like every seller has the same idea today.'],
-        ['calm', 'I can wait for a better deal.'],
-        ['reserved', 'I will look elsewhere.']
+        ['thrifty', 'Сравнить еще несколько цен.'],
+        ['driven', 'Хочу вернуться к охоте, но не за любую цену.'],
+        ['careful', 'Я бы предпочел сохранить резерв, а не пустой кошелек.'],
+        ['weary', 'Похоже, каждый продавец сегодня имеет одну и ту же идею.'],
+        ['calm', 'Могу подождать лучшей цены.'],
+        ['reserved', 'Посмотрю где-нибудь еще.']
     ],
     'reaction.local.rest.reply': [
-        ['warm', 'Take your time, {name}. No need to rush.'],
-        ['careful', 'Better a break than another trip back dead, {name}.'],
-        ['driven', 'Catch your breath, {name}. Plenty left to do.'],
-        ['calm', 'The mobs can wait, {name}.'],
-        ['social', 'Even the quiet part of a run is better with company, {name}.'],
-        ['reserved', 'Rough run, {name}?']
+        ['warm', 'Отдыхайте, {name}. Нет смысла спешить.'],
+        ['careful', 'Лучше перерыв, чем еще один рейд обратно мертвым, {name}.'],
+        ['driven', 'Поправь дыхание, {name}. Еще много дел.'],
+        ['calm', 'Мобы могут ждать, {name}.'],
+        ['social', 'Даже тихая часть рейда лучше с компанией, {name}.'],
+        ['reserved', 'Сложный рейд, {name}?']
     ],
     'reaction.local.rest.close': [
-        ['warm', 'Thanks, {responder}. A minute should help.'],
-        ['careful', 'Not going back half ready.'],
-        ['driven', 'Just catching my breath. I still have work to do.'],
-        ['calm', 'Quite happy to sit here for a bit.'],
-        ['weary', 'Might need more than a minute, honestly.'],
-        ['reserved', 'I will be fine.']
+        ['warm', 'Спасибо, {responder}. Минута помогла.'],
+        ['careful', 'Не возвращайся наполовину готовым.'],
+        ['driven', 'Просто отдыхал. У меня еще есть дела.'],
+        ['calm', 'Хорошо сидеть здесь немного.'],
+        ['weary', 'Возможно, мне нужно больше минуты, честно.'],
+        ['reserved', 'Я буду в порядке.']
     ],
     'reaction.local.rested.reply': [
-        ['warm', 'Good luck out there, {name}.'],
-        ['careful', 'Take it steady, {name}.'],
-        ['driven', 'Make the next run count, {name}.'],
-        ['daring', 'Go give them something to worry about, {name}.'],
-        ['social', 'See you around, {name}!'],
-        ['reserved', 'Safe travels, {name}.']
+        ['warm', 'Удачи вам там, {name}.'],
+        ['careful', 'Держитесь осторожно, {name}.'],
+        ['driven', 'Сделайте следующий рейд, {name}.'],
+        ['daring', 'Попробуйте что-нибудь, на что стоит обратить внимание, {name}.'],
+        ['social', 'Видимся снова, {name}!'],
+        ['reserved', 'Безопасное путешествие, {name}.']
     ],
     'reaction.local.rested.close': [
-        ['warm', 'Thanks. You too, {responder}.'],
-        ['careful', 'Keeping an eye on the way out this time.'],
-        ['driven', 'Time to get something done.'],
-        ['daring', 'No promises about taking it easy.'],
-        ['calm', 'We will see what the next run brings.'],
-        ['reserved', 'Thanks.']
+        ['warm', 'Спасибо, {responder}. Готов.'],
+        ['careful', 'Посмотрю на выход из этого раза.'],
+        ['driven', 'Время сделать что-то.'],
+        ['daring', 'Нет обещаний о том, чтобы не делать это снова.'],
+        ['calm', 'Мы посмотрим, что принесет следующий рейд.'],
+        ['reserved', 'Спасибо.']
     ],
     'reaction.local.victory.reply': [
-        ['warm', 'Nicely done, {name}.'],
-        ['careful', 'Do not let it go to your head, {name}.'],
-        ['driven', 'Keep that up, {name}.'],
-        ['daring', 'Bet you could handle a bit more, {name}.'],
-        ['social', 'There you go, {name}!'],
-        ['reserved', 'Clean work, {name}.']
+        ['warm', 'Хорошо сделано, {name}.'],
+        ['careful', 'Не позволяйте этому захватить вас, {name}.'],
+        ['driven', 'Продолжайте, {name}.'],
+        ['daring', 'Попробуйте еще немного, {name}.'],
+        ['social', 'Вот так, {name}!'],
+        ['reserved', 'Хорошая работа, {name}.']
     ],
     'reaction.local.victory.close': [
-        ['warm', 'Thanks, {responder}.'],
-        ['careful', 'One good fight. Still watching the next pull.'],
-        ['driven', 'That is more like it.'],
-        ['daring', 'Starting to wonder what else I can take.'],
-        ['calm', 'Happy with that one.'],
-        ['reserved', 'Worked out.']
+        ['warm', 'Спасибо, {responder}.'],
+        ['careful', 'Один хороший рейд. Все еще следую за следующим.'],
+        ['driven', 'Это то, что я хотел.'],
+        ['daring', 'Начинаю думать, что могу взять больше.'],
+        ['calm', 'Хорошо с этим.'],
+        ['reserved', 'Работает.']
     ],
     'reaction.local.revived.reply': [
-        ['warm', 'Good to see you upright, {name}.'],
-        ['careful', 'Give yourself a moment before heading out, {name}.'],
-        ['calm', 'Fresh start, {name}.'],
-        ['direct', 'Try a different pull this time, {name}.'],
-        ['social', 'Welcome back, {name}!'],
-        ['reserved', 'Back with us, {name}.']
+        ['warm', 'Приятно видеть вас живым, {name}.'],
+        ['careful', 'Дайте себе минуту перед тем, как уйти, {name}.'],
+        ['calm', 'Новый старт, {name}.'],
+        ['direct', 'Попробуйте другой рейд, {name}.'],
+        ['social', 'Добро пожаловать обратно, {name}!'],
+        ['reserved', 'Вернулся с нами, {name}.']
     ],
     'reaction.local.revived.close': [
-        ['warm', 'Thanks, {responder}. Glad to be back.'],
-        ['careful', 'Taking a moment to get ready first.'],
-        ['calm', 'No point dwelling on it.'],
-        ['driven', 'Still have a level to work towards.'],
-        ['weary', 'Would really like to avoid doing that again.'],
-        ['reserved', 'Still here.']
+        ['warm', 'Спасибо, {responder}. Рад вернуться.'],
+        ['careful', 'Посмотрю на выход из этого раза.'],
+        ['calm', 'Нет смысла думать об этом.'],
+        ['driven', 'Еще один уровень за мной.'],
+        ['weary', 'Было бы приятно не делать это снова.'],
+        ['reserved', 'Все еще здесь.']
     ]
 };
 
