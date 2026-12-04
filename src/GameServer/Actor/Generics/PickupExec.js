@@ -40,7 +40,7 @@ function pickupExec(session, actor, data, onComplete, canContinue = () => true) 
         if (isCurrent()) session.dataSendToMe(ServerResponse.actionFailed());
         utils.infoWarn(
             'GameServer',
-            'Pickup failed actor=%s item=%s error=%s',
+            'Нельзя поднять actor=%s item=%s error=%s',
             actor?.fetchName?.() || actor?.fetchId?.() || 'unknown',
             data?.id || 'unknown',
             err?.message || String(err)

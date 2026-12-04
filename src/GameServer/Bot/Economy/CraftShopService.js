@@ -34,7 +34,7 @@ const STATION_LAYOUT = [
     ['d', 'heavy', 'D Heavy: Brigandine Set', [79, 263, 266, 268, 271]],
     ['d', 'robe', 'D Robe: Mithril Set', [82, 83, 272]],
     ['d', 'light', 'D Light: Manticore Set', [80, 81, 267]],
-    ['d', 'weapons', 'D Grade Weapons'],
+    ['d', 'weapons', 'D Grade Weapons', [178, 179, 180, 181, 182, 183, 184, 185, 186, 188, 311]],
     ['d', 'jewelry', 'D Jewelry', [50, 51, 52]],
     ['c', 'heavy', 'C Heavy: Full Plate Set', [124, 303, 305, 307]],
     ['c', 'robe', 'C Robes: Karmian & Divine', [100, 92, 282, 288, 126, 127, 302, 309]],

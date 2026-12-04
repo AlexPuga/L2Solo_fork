@@ -22,6 +22,11 @@ const TABS = Object.freeze([
     { id: 'buff', label: 'Buffer' },
     { id: 'adena', label: 'Adena', enabled: () => config().adena },
     { id: 'class', label: 'Class', enabled: () => config().classChange },
+    // { id: 'class_human', label: 'HM', enabled: true },
+    // { id: 'class_elf', label: 'EL', enabled: true },
+    // { id: 'class_darkelf', label: 'DE', enabled: true },
+    // { id: 'class_orc', label: 'OR', enabled: true },
+    // { id: 'class_dvarf', label: 'DW', enabled: true },
     // Only when the Last Hero event (branch feat/last-hero) is installed: its own window, as a tab.
     { id: 'hero', label: 'Last Hero', enabled: () => !!lastHero() },
     { id: 'market', label: 'Market Board' }
@@ -112,8 +117,15 @@ function handleBoard(session, args = []) {
     }
     if (tab === 'class' && config().classChange) {
         const actor = session.actor;
+        console.log('--AAAA--', actor)
         return classes().act(session, action, arg).then((state) => (session.actor === actor ? showClass(session, state) : null));
     }
+
+    // if (tab === 'class_human' && config().classChange) {
+    //     const actor = session.actor;
+    //     return classes().act(session, action, arg).then((state) => (session.actor === actor ? showClass(session, state) : null));
+    // }
+
     if (tab === 'hero' && lastHero()) {
         const actor = session.actor;
         return lastHero().act(session, action).then((state) => (session.actor === actor ? showHero(session, state) : null));

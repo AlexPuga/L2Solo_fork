@@ -82,10 +82,10 @@ function levelUp(session, actor, nextLevel) {
         try {
             const BotManager = invoke('GameServer/Bot/BotManager');
             const levelUpPhrases = [
-                `Awesome! I just leveled up to level ${nextLevel}!`,
-                `Lvl ${nextLevel}! I'm getting so strong!`,
-                `Yes! Level ${nextLevel}! Kelters stand no chance!`,
-                `Level up! ${nextLevel}! Time to farm harder!`
+                `Потрясающе! Я только что взял ${nextLevel} уровень!`,
+                `${nextLevel} левел! Моя сила растет!`,
+                `Да! ${nextLevel} уровень! Теперь всех порву!`,
+                `Повышаем уровень! ${nextLevel}! Нужно больше фарма!`
             ];
             const phrase = levelUpPhrases[Math.floor(Math.random() * levelUpPhrases.length)];
             setTimeout(() => {

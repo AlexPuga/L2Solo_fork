@@ -196,7 +196,7 @@ function orderedEffects(actor) {
 function limitFor(actor) {
     const session = actor?.session;
     if (!session || actor.fetchKind || String(session.accountId || '').startsWith('bot_')) return BUFF_LIMIT;
-    return require('../Solo/SoloConfig').config().buffSlots;
+    return 28;
 }
 
 function enforceSlotLimits(actor) {

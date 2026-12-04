@@ -79,7 +79,7 @@ function afkOfferText(shop, line) {
     if (!name) return '';
     const side = Number(shop.storeType) === 3 ? 'WTB' : 'WTS';
     const town = String(shop.town || 'town').replace(/[{}_]/g, '').slice(0, 30);
-    const suffix = ` x${Number(line.count)} — ${Number(line.price).toLocaleString('en-US')} Adena ea, ${town}. PM me.`;
+    const suffix = ` x${Number(line.count)}. Цена ${Number(line.price).toLocaleString('ru-RU')}, ${town}. В приват.`;
     const room = 120 - side.length - 1 - suffix.length;
     if (room < 8) return '';
     return `${side} ${name.length > room ? `${name.slice(0, room - 3).trimEnd()}...` : name}${suffix}`;

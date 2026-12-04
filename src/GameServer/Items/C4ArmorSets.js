@@ -47,7 +47,8 @@ const ARMOR_SETS = [
     { name: 'Majestic Robe Set', chest: 2409, legs: 0, head: 2419, gloves: 5776, feet: 5788, skillId: 3541, shield: 0, shieldSkillId: 0 },
     { name: 'Imperial Crusader Set', chest: 6373, legs: 6374, head: 6378, gloves: 6375, feet: 6376, skillId: 3553, shield: 6377, shieldSkillId: 3554 },
     { name: 'Draconic Leather Set', chest: 6379, legs: 0, head: 6382, gloves: 6380, feet: 6381, skillId: 3555, shield: 0, shieldSkillId: 0 },
-    { name: 'Major Arcana Set', chest: 6383, legs: 0, head: 6386, gloves: 6384, feet: 6385, skillId: 3556, shield: 0, shieldSkillId: 0 }
+    { name: 'Major Arcana Set', chest: 6383, legs: 0, head: 6386, gloves: 6384, feet: 6385, skillId: 3556, shield: 0, shieldSkillId: 0 },
+    { name: 'Sage Rag Set', chest: 438, legs: 1125, head: 0, gloves: 2451, feet: 0, skillId: 3510, shield: 0, shieldSkillId: 0 }
 ];
 
 const SET_SKILLS = {
@@ -61,7 +62,7 @@ const SET_SKILLS = {
     3507: { name: 'Elven Mithril Set', stats: { runSpdAdd: 7, WIT: 1, INT: -1 } },
     3508: { name: 'Mithril Light Armor Set', stats: { pEvasionRateAdd: 4 } },
     3509: { name: 'Chain Mail Set', stats: { daggerWpnVuln: 0.9476 } },
-    3510: { name: 'Karmian Set', stats: { pDefMul: 1.0524, castSpdMul: 1.15 } },
+    3510: { name: 'Karmian Set', stats: { pDefMul: 1.0524, castSpdMul: 1.15, runSpdAdd: 7 } },
     3511: { name: 'Plated Leather Set', stats: { STR: 4, CON: -1 } },
     3512: { name: 'Composite Heavy Armor Set', stats: { maxLoad: 5795 } },
     3513: { name: "Demon's Set", stats: { maxHpAdd: -270, INT: 4, WIT: -1 } },
@@ -74,7 +75,7 @@ const SET_SKILLS = {
     3520: { name: "Zubei's Leather Shirt Light Armor Set", stats: { pEvasionRateAdd: 4 } },
     3521: { name: 'Avadon Light Armor Set', stats: { mDefMul: 1.0525, maxLoad: 5795 } },
     3522: { name: 'Tunic of Zubei Robe Set', stats: { mAtkMul: 1.1, regMp: 0.95 } },
-    3523: { name: 'Avadon Robe Set', stats: { pDefMul: 1.0547, castSpdMul: 1.15 } },
+    3523: { name: 'Avadon Robe Set', stats: { pDefMul: 1.0547, castSpdMul: 1.15, runSpdAdd: 7 } },
     3524: { name: 'Blue Wolf Heavy Armor Set', stats: { runSpdAdd: 7, regHp: 1.0524, STR: 3, CON: -1, DEX: -2 } },
     3525: { name: 'Doom Heavy Armor Set', stats: { maxHpAdd: 320, breath: 200, STR: -3, CON: 3 } },
     3526: { name: 'Blue Wolf Light Armor Set', stats: { pDefMul: 1.0524, castSpdMul: 1.15, INT: -2, MEN: 3, WIT: -1 } },
@@ -105,7 +106,7 @@ const SET_SKILLS = {
     3553: { name: 'Imperial Crusader Heavy Armor Set', stats: { pDefMul: 1.08, maxHpAdd: 445, sleepVuln: 0.3, rootVuln: 0.3, DEX: -2, STR: 2 } },
     3554: { name: 'Equipped with Shield', stats: { poisonVuln: 0.2, bleedVuln: 0.2 } },
     3555: { name: 'Draconic Light Armor Set', stats: { pAtkSpdMul: 1.04, pAtkMul: 1.04, maxMpAdd: 289, maxLoad: 5759, DEX: 1, STR: 1, CON: -2 } },
-    3556: { name: 'Major Arcana Robe Set', stats: { mAtkMul: 1.17, runSpdAdd: 7, cancelAdd: -50, maxLoad: 5759, WIT: 1, INT: 1, MEN: -2, stunVuln: 0.5 } }
+    3556: { name: 'Major Arcana Robe Set', stats: { mAtkMul: 1.17, runSpdAdd: 7, cancelAdd: -50, maxLoad: 5759, WIT: 1, INT: 1, MEN: -2, stunVuln: 0.5, castSpdMul: 1.15 } }
 };
 
 // Static game data: only sets matching a worn chest can be active.

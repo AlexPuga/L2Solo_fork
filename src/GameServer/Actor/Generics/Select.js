@@ -115,6 +115,132 @@ function openManufactureWindow(session, crafter) {
     session.dataSendToMe(ServerResponse.recipeShopSellList(crafter, session.actor));
 }
 
+// --- TARGET VITALS (FLOATING TITLE AND STATUS UPDATE) START ---
+const targetVitalsState = new WeakMap();
+
+function restoreTargetTitle(session, targetActor) {
+    if (!session?.dataSendToMe || !targetActor || typeof ServerResponse.charInfo !== 'function') return;
+    try {
+        session.dataSendToMe(ServerResponse.charInfo(targetActor));
+    } catch (_) {}
+}
+
+function stopTargetVitalsLoop(session, restoreActor = null) {
+    if (!session) return;
+    const prev = targetVitalsState.get(session);
+    if (prev) {
+        if (prev.timer) clearInterval(prev.timer);
+        targetVitalsState.delete(session);
+        const actorToRestore = restoreActor || prev.targetActor;
+        if (actorToRestore) restoreTargetTitle(session, actorToRestore);
+        return;
+    }
+    if (restoreActor) restoreTargetTitle(session, restoreActor);
+}
+
+function toPercent(current, max) {
+    const c = Number(current ?? 0);
+    const m = Number(max ?? 0);
+    if (!Number.isFinite(c) || !Number.isFinite(m) || m <= 0) return 0;
+    return Math.max(0, Math.min(100, Math.round((c / m) * 100)));
+}
+
+function formatTargetFloatingTitle(targetActor) {
+    const hpPct = toPercent(targetActor?.fetchHp?.(), targetActor?.fetchMaxHp?.());
+    const maxCp = Number(targetActor?.fetchMaxCp?.() ?? 0);
+    if (maxCp > 0) {
+        const cpPct = toPercent(targetActor?.fetchCp?.(), maxCp);
+        return `HP ${hpPct}% | CP ${cpPct}%`;
+    }
+    return `HP ${hpPct}%`;
+}
+
+function emitTargetFloatingTitle(session, targetActor, stateObj = null, force = false) {
+    if (!session?.dataSendToMe || !targetActor || typeof ServerResponse.charInfo !== 'function') return false;
+    const titleText = formatTargetFloatingTitle(targetActor);
+    const now = Date.now();
+    const keepAliveExpired = !stateObj || !stateObj.lastSentAt || (now - stateObj.lastSentAt) >= 1000;
+    if (!force && stateObj && stateObj.lastTitle === titleText && !keepAliveExpired) {
+        return false;
+    }
+    session.dataSendToMe(ServerResponse.charInfo(targetActor, titleText));
+    if (stateObj) {
+        stateObj.lastTitle = titleText;
+        stateObj.lastSentAt = now;
+    }
+    return true;
+}
+
+function targetVitalsSnapshot(targetActor) {
+    return [
+        targetActor.fetchHp(),
+        targetActor.fetchMaxHp(),
+        targetActor.fetchMp(),
+        targetActor.fetchMaxMp(),
+        targetActor.fetchCp?.() || 0,
+        targetActor.fetchMaxCp?.() || 0
+    ].map(value => Number(value) || 0);
+}
+
+function emitTargetVitalsUpdate(session, targetActor, stateObj, force = false) {
+    if (!session?.dataSendToMe || !targetActor
+        || typeof targetActor.fetchHp !== 'function'
+        || typeof targetActor.fetchMaxHp !== 'function'
+        || typeof targetActor.fetchMp !== 'function'
+        || typeof targetActor.fetchMaxMp !== 'function') return false;
+    const snapshot = targetVitalsSnapshot(targetActor);
+    if (!force && stateObj.lastVitals
+        && snapshot.every((value, index) => value === stateObj.lastVitals[index])) return false;
+
+    session.dataSendToMe(invoke('GameServer/Actor/Actor').vitalsPacket(targetActor));
+    stateObj.lastVitals = snapshot;
+    return true;
+}
+
+function startTargetVitalsLoop(session, actor, targetActor, selectionOnly = false) {
+    const prev = targetVitalsState.get(session);
+    const prevActor = (prev && prev.targetActor !== targetActor) ? prev.targetActor : null;
+    stopTargetVitalsLoop(session, prevActor);
+
+    if (selectionOnly || !session?.dataSendToMe || !actor || !targetActor) return;
+    if (Number(actor.fetchId?.() ?? 0) === Number(targetActor.fetchId?.() ?? 0)) return;
+
+    const targetId = Number(targetActor.fetchId?.() ?? 0);
+    if (!targetId) return;
+
+    const stateObj = { timer: null, targetActor, lastTitle: null, lastSentAt: 0, lastVitals: null };
+    emitTargetFloatingTitle(session, targetActor, stateObj, true);
+    emitTargetVitalsUpdate(session, targetActor, stateObj, true);
+
+    const timer = setInterval(() => {
+        try {
+            if (!session?.actor || session.actor !== actor || !session?.dataSendToMe) {
+                stopTargetVitalsLoop(session, targetActor);
+                return;
+            }
+            if (Number(actor.fetchDestId?.() ?? 0) !== targetId) {
+                stopTargetVitalsLoop(session, targetActor);
+                return;
+            }
+            if (targetActor?.state?.fetchDead?.()) {
+                stopTargetVitalsLoop(session, targetActor);
+                emitTargetVitalsUpdate(session, targetActor, stateObj, true);
+                return;
+            }
+            const titleUpdated = emitTargetFloatingTitle(session, targetActor, stateObj, false);
+            emitTargetVitalsUpdate(session, targetActor, stateObj, titleUpdated);
+        } catch (error) {
+            stopTargetVitalsLoop(session, targetActor);
+            utils.infoWarn('Select', 'target vitals update failed: %s', error?.message || error);
+        }
+    }, 250);
+
+    if (typeof timer.unref === 'function') timer.unref();
+    stateObj.timer = timer;
+    targetVitalsState.set(session, stateObj);
+}
+// --- TARGET VITALS (FLOATING TITLE AND STATUS UPDATE) END ---
+
 function select(session, actor, data) {
     const Generics = invoke(path.actor);
     const moveGeneration = Number(actor.moveRequestGeneration || 0);
@@ -127,6 +253,7 @@ function select(session, actor, data) {
     if (selectionOnly && Number(actor.fetchDestId()) === Number(data.id)) return;
 
     if (actor.fetchId() === data.id) { // Click on self
+        stopTargetVitalsLoop(session);
         actor.setDestId(actor.fetchId());
         session.dataSendToMe(ServerResponse.destSelected(actor.fetchDestId()));
         session.dataSendToMe(ServerResponse.relationChanged(actor));
@@ -158,6 +285,7 @@ function select(session, actor, data) {
             actor.setDestId(user.fetchId());
             session.dataSendToMe(ServerResponse.destSelected(actor.fetchDestId()));
             session.dataSendToMe(ServerResponse.relationChanged(user));
+            startTargetVitalsLoop(session, actor, user, selectionOnly);
             return;
         }
         // Second click on bot
@@ -195,6 +323,7 @@ function select(session, actor, data) {
         // Another AI pass can select this target while the lookup is pending.
         if (selectionOnly && Number(actor.fetchDestId()) === Number(npc.fetchId())) return;
         if (npc.fetchId() !== actor.fetchDestId()) { // First click on a Creature
+            stopTargetVitalsLoop(session);
             actor.setDestId(npc.fetchId());
             session.dataSendToMe(ServerResponse.destSelected(actor.fetchDestId(), actor.fetchLevel() - npc.fetchLevel()));
             actor.statusUpdateVitals(npc);
@@ -219,6 +348,7 @@ function select(session, actor, data) {
                     actor.setDestId(user.fetchId());
                     session.dataSendToMe(ServerResponse.destSelected(actor.fetchDestId()));
                     session.dataSendToMe(ServerResponse.relationChanged(user));
+                    startTargetVitalsLoop(session, actor, user, selectionOnly);
                 }
                 else { // Second click on same User
                     if (!isCurrent()) return;

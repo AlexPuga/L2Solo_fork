@@ -157,37 +157,37 @@ async function handleBuy(playerSession, intent) {
     if (intent.action === 'decline') {
         buyNegotiations.delete(key);
         return { handled: true, ok: true, action: 'shop_decline',
-            reply: 'No deal. My buy shop keeps its current bid.' };
+            reply: 'Сделка отклонена. Цена остается прежней.' };
     }
     if (intent.action === 'accept' && !current) return {
         handled: true, ok: false, action: 'shop_accept', reason: 'shop_offer_changed',
-        reply: 'That offer has changed. Check my shop and send a new price.'
+        reply: 'Это предложение было изменено. Проверь мой магазин и отправь новую цену.'
     };
     if (intent.action === 'accept') {
         const line = shop.items.find((item) => Number(item.afkTradeLineId) === current.lineId);
         if (!line || Number(line.count) < current.quantity) {
             buyNegotiations.delete(key);
             return { handled: true, ok: false, action: 'shop_accept', reason: 'shop_offer_changed',
-                reply: 'That offer has changed. Check my shop and send a new price.' };
+                reply: 'Это предложение было изменено. Проверь мой магазин и отправь новую цену.' };
         }
         try {
             const updated = await AfkTrade.repriceBot(shop.ownerId, current.lineId,
                 current.unitPrice, current.revision, current.quantity);
             buyNegotiations.delete(key);
             return { handled: true, ok: true, action: 'shop_accept',
-                reply: `Deal. My buy shop now offers ${current.unitPrice} Adena each for ${current.quantity}x ${line.name}.`,
+                reply: `Сделка. Теперь цена ${current.unitPrice} за ${current.quantity}x ${line.name}.`,
                 store: updated };
         } catch (error) {
             buyNegotiations.delete(key);
             return { handled: true, ok: false, action: 'shop_accept', reason: error.message,
-                reply: 'I cannot fund that price now. Check my shop and try again.' };
+                reply: 'Нет, сейчас я не могу установть такую цену. Попробуй позже.' };
         }
     }
     const line = shop.items.find((item) => Number(item.selfId) === intent.itemId);
     if (!line || intent.quantity < 1 || intent.quantity > Number(line.count)
         || intent.totalPrice % intent.quantity !== 0) return {
         handled: true, ok: false, action: 'shop_quote', reason: 'invalid_shop_offer',
-        reply: 'Tell me: sell Item Name x1 for 500 Adena. Use a whole price per item.'
+        reply: 'Пиши мне: Продай Предмет x1 за 500 аден. Цена должна быть полной, за всю покупку.'
     };
     const proposed = intent.totalPrice / intent.quantity;
     const limit = buyPriceLimit(line);
@@ -198,7 +198,7 @@ async function handleBuy(playerSession, intent) {
     buyNegotiations.set(key, offer);
     return { handled: true, ok: true,
         action: intent.action === 'counter' ? 'shop_counter' : 'shop_quote',
-        reply: `I can pay ${unitPrice * intent.quantity} Adena for ${intent.quantity}x ${line.name}. Reply accept, or send another offer.`,
+        reply: `Я могу продать по ${unitPrice * intent.quantity} за ${intent.quantity}x ${line.name}. Пиши, если согласен, или отправь другое предложение.`,
         negotiation: offer };
 }
 

@@ -64,8 +64,8 @@ function record(source, mob, now = Date.now(), rng = Math.random) {
     session.nextMobCompetitionAt = now + COOLDOWN_MS;
     const name = String(attacker.fetchName?.() || 'You').replace(/[\x00-\x1f]/g, '').slice(0, 24);
     const lines = Voice.trait(session, 'assertiveness') > 0.6
-        ? [`${name}, I started on this mob. Back off.`, `Find your own mob, ${name}. I'm not sharing this one.`]
-        : [`${name}, I was already fighting this mob. Please find another.`, `I don't like you taking my mob, ${name}.`];
+        ? [`${name}, Это мой моб". Отвали.`, `Вали на другой спот, ${name}. Здесь тебе ничего не обломится`]
+        : [`${name}, Я в полне могу сам справится с этим мобов. Найди себе дроугую цель.`, `Мне не нравится, когда трогают вещи, принадлежащие мне.., ${name}.`];
     const attack = rng() < attackChance(session, attacker, now)
         && Risk.defenseDecision(session, [attacker], { key: Revenge.decisionKey(session, attacker, 'mob_competition', now) }).action === 'fight';
     const started = Revenge.request(session, attacker, 'mob_competition', lines, attack, now, rng);
